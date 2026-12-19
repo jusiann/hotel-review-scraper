@@ -1,30 +1,34 @@
-# Adil — Extracted Turkish Hotel Reviews Dataset (`adil-extracted-data`)
+# adil-extracted-data
 
-Clean, deduplicated, zero-overlap Turkish hotel reviews collected by **Adil** from **Google Maps Turkey** (`2011–2026`).
+Google Maps Türkiye otel yorumlarından derlenmiş, tekilleştirilmiş veri seti.
 
-## Dataset File
+## Dosya Bilgisi
 
-- **[`all_reviews_deduplicated.csv`](all_reviews_deduplicated.csv)** — **41,792 unique Turkish hotel reviews** (`15.48 MB`, UTF-8 `utf-8-sig`)
-- **Columns:** `YorumID,Yorum,Yorumtarihi,Rating`
-- **Date Range:** `2011-03-04` → `2026-12-19`
-- **Unique Hotels:** **1,547** across Turkey
-- **Duplicates:** `0` (verified via SHA-256 `content_hash`)
+- **Dosya:** [`all_reviews_deduplicated.csv`](all_reviews_deduplicated.csv)
+- **Satır sayısı:** 41.792 (tekrarsız)
+- **Dosya boyutu:** 15.48 MB
+- **Kodlama:** UTF-8 (`utf-8-sig`)
+- **Şema:** `YorumID,Yorum,Yorumtarihi,Rating`
+- **Tarih aralığı:** `2011-03-04` – `2026-12-19`
+- **Benzersiz tesis sayısı:** 1.547
 
-## Source Breakdown (Merged into `all_reviews_deduplicated.csv`)
+## Kaynak Dağılımı
 
-| Collection Method | Original Source | Unique Reviews | Coverage |
+| Toplayıcı | Asıl Kaynak | Tekil Yorum | Kapsam |
 |---|---|---:|---|
-| Serper.dev API | Google Maps Turkey *(2011–2026)* | **31,569** | 5 cities, 100 hotels (Bursa, Sakarya/Sapanca, Afyonkarahisar, Yalova, Bolu) |
-| Playwright (Chromium) | Google Maps Turkey *(2012–2026)* | **7,128** | 17 cities, 1,440 hotels (Antalya, Muğla, İstanbul, İzmir, Balıkesir, Çanakkale, Aydın, Nevşehir…) |
-| Hugging Face (`opdullah/turkish-google-maps-reviews`) | Google Maps Turkey *(2017–2025)* | **3,095** | Turkey-wide hotel category filter |
-| **Total (Deduplicated)** | **Google Maps Turkey** | **41,792** | **1,547 unique hotels** |
+| Serper.dev API | Google Maps Türkiye (2011–2026) | 31.569 | Bursa, Sakarya, Afyonkarahisar, Yalova, Bolu (100 otel) |
+| Playwright (Chromium) | Google Maps Türkiye (2012–2026) | 7.128 | 17 il, 1.440 otel (Antalya, Muğla, İstanbul, İzmir, Balıkesir, Çanakkale, Aydın, Nevşehir vb.) |
+| Hugging Face (`opdullah/turkish-google-maps-reviews`) | Google Maps Türkiye (2017–2025) | 3.095 | Otel/konaklama kategorisi filtresi |
+| **Toplam** | **Google Maps Türkiye** | **41.792** | **1.547 tesis** |
 
-## Rating Distribution (`1–5`)
+## Puan Dağılımı (1–5)
 
-- **1★:** 4,831
-- **2★:** 1,484
-- **3★:** 2,169
-- **4★:** 3,926
-- **5★:** 29,382
+| Puan | Adet |
+|---|---:|
+| 1 | 4.831 |
+| 2 | 1.484 |
+| 3 | 2.169 |
+| 4 | 3.926 |
+| 5 | 29.382 |
 
-*(Raw source CSVs remain locally outside Git in `data/raw/`, while `team_data/shared_registry/` holds deduplication hashes and scraped hotel IDs so teammates never duplicate work.)*
+Ham kaynak dosyaları yerel ortamda (`data/raw/`) saklanmaktadır. Ekip içi çakışma kontrolü `team_data/shared_registry/` altındaki otel kimlikleri ve SHA-256 hash listesi üzerinden yürütülür.

@@ -1,106 +1,103 @@
-# 🏨 Turkish Hotel Review Scraper — Ekip Uygulaması
+# hotel-review-scraper
 
-4 kişilik ekip (**Adil, Metehan, Ayşegül, Umut**) için hazırlanmış, **ücretsiz API'lerle** çakışmasız Türkçe otel yorumu (`YorumID, Yorum, Yorumtarihi, Rating`) toplama uygulaması.
+Türkçe otel yorumlarını (`YorumID, Yorum, Yorumtarihi, Rating`) birden fazla API sağlayıcısı ve tarayıcı otomasyonu üzerinden toplayan, çok kullanıcılı çakışma korumalı veri toplama aracı.
 
----
+## Ekip Görev Dağılımı
 
-## 👥 Ekip Görev Dağılımı & Kişisel Rehberler (Tıkla ve Başla!)
+Toplam 102 bölge sorgusu üç ekip üyesi arasında 34 / 34 / 34 olarak eşit dağıtılmıştır.
 
-Kalan **102 turizm bölgesi** 3 ekip arkadaşına **34 / 34 / 34** tam eşit bölünmüştür. Herkes kendi rehberine tıklayıp adımları birebir uygulayabilir:
-
-| Ekip Üyesi | Durum | Atanan Bölge | Kişisel Adım Adım Rehber |
+| Üye | Durum | Atanan Kapsam | Dokümantasyon |
 |---|---|---|---|
-| **Adil** | ✅ Tamamlandı (**41.792 yorum**) | Bursa, Sapanca, Afyon, Yalova, Bolu (+ Playwright & HF) | [Adil'in Verileri (`adil-extracted-data/`)](adil-extracted-data/README.md) |
-| **Metehan** | ⏳ Sıra Sende | **34 bölge** (Muğla, İzmir, Balıkesir, Aydın, Denizli, Kütahya) | 👉 [Metehan'ın Rehberi](team_data/contributors/metehan/README.md) |
-| **Ayşegül** | ⏳ Sıra Sende | **34 bölge** (Antalya tüm beldeler, Çanakkale, Mersin, Adana) | 👉 [Ayşegül'ün Rehberi](team_data/contributors/aysegul/README.md) |
-| **Umut** | ⏳ Sıra Sende | **34 bölge** (İstanbul, Kapadokya, Ankara, Karadeniz, Doğu/Güneydoğu) | 👉 [Umut'un Rehberi](team_data/contributors/umut/README.md) |
+| Adil | Tamamlandı (41.792 yorum) | Bursa, Sakarya, Afyonkarahisar, Yalova, Bolu (Serper + Playwright + HF) | [`adil-extracted-data/README.md`](adil-extracted-data/README.md) |
+| Metehan | Bekliyor | 34 bölge: Muğla, İzmir, Balıkesir, Aydın, Denizli, Kütahya | [`team_data/contributors/metehan/README.md`](team_data/contributors/metehan/README.md) |
+| Ayşegül | Bekliyor | 34 bölge: Antalya, Çanakkale, Mersin, Adana | [`team_data/contributors/aysegul/README.md`](team_data/contributors/aysegul/README.md) |
+| Umut | Bekliyor | 34 bölge: İstanbul, Nevşehir, Ankara, Trabzon, Kocaeli, Eskişehir, Konya, Kayseri, Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`team_data/contributors/umut/README.md`](team_data/contributors/umut/README.md) |
 
----
+## Gereksinimler
 
-## 🚀 4 Adımda Yorum Toplamaya Başla (Herkes İçin Ortak Akış)
+- Python 3.10 veya üzeri.
+- Çekirdek API toplayıcıları yalnızca Python standart kütüphanesi ile çalışır; ek paket kurulumu gerekmez.
+- Tarayıcı tabanlı toplama (`playwright_gmaps`) opsiyoneldir (`pip install playwright && playwright install chromium`).
 
-### 1️⃣ Projeyi Bilgisayarına İndir
-> Python 3.10+ yüklü olması yeterlidir. **Hiçbir `pip install` gerekmez!** (Sadece Playwright istersen opsiyoneldir.)
+## Kurulum ve Kullanım
+
+### 1. Depoyu Klonlama
 
 ```bash
 git clone https://github.com/jusiann/hotel-review-scraper.git
 cd hotel-review-scraper
 ```
 
-### 2️⃣ Ücretsiz API Anahtarını Al (Kredi Kartı GEREKMEZ)
-En çok yorumu tek başına **Serper.dev** verir (~25.000–35.000 Türkçe otel yorumu!):
+### 2. API Anahtarı Temini
 
-1. **Serper.dev** (⭐ Öncelikli — **2.500 ücretsiz kredi**, kredi kartı yok): https://serper.dev/ → Üye ol → Dashboard'dan `API Key` kopyala.
-2. İstersen ekstra ücretsiz anahtarlar da alabilirsin (hepsi kredi kartsız):
-   - **SerpApi** (250 arama/ay): https://serpapi.com/users/sign_up
-   - **HasData** (1.000 kredi/ay): https://app.hasdata.com/
-   - **Outscraper** (500 yorum/ay): https://app.outscraper.com/
-   - **Apify** (\$5/ay kredi): https://console.apify.com/
-   - **SearchApi.io** (100 arama): https://www.searchapi.io/
+Kredi kartı gerektirmeyen ücretsiz servisler:
 
-### 3️⃣ Uygulamayı Çalıştır (`1` → `2` → `6`)
-Terminale sadece şunu yaz:
+- **Serper.dev** (2.500 kredi, önerilen): https://serper.dev/
+- **SerpApi** (250 istek/ay): https://serpapi.com/users/sign_up
+- **HasData** (1.000 kredi/ay): https://app.hasdata.com/
+- **Outscraper** (500 yorum/ay): https://app.outscraper.com/
+- **Apify** ($5/ay kredi): https://console.apify.com/
+- **SearchApi.io** (100 istek): https://www.searchapi.io/
+
+### 3. Uygulama Üzerinden Veri Toplama
 
 ```bash
 python main.py
 ```
 
-Açılan menüde sırasıyla şu tuşlara bas:
+Menü adımları:
 
-1. **`1` yazıp Enter'a bas** *(Öğrenci Profili & API Anahtarları Ayarla)*:
-   - Adını yaz: `metehan` / `aysegul` / `umut`
-   - Şehir slotu otomatik gelir, **Enter**'a bas.
-   - `Serper.dev` satırına kopyaladığın API anahtarını yapıştır (diğerlerini almadıysan boş bırakıp **Enter** ile geç).
-   - *(Merak etme: API anahtarın sadece senin bilgisayarındaki `.env` dosyasına kaydedilir, GitHub'a **asla** gitmez!)*
-2. **`2` yazıp Enter'a bas** *(Yorum Toplamayı Başlat)*:
-   - Kaynak sorunca **`serper`** yazıp Enter'a bas *(birden fazla API eklediysen `all` yazabilirsin)*.
-   - Maksimum yorum sorunca **Enter**'a bas (varsayılan `40000`).
-   - Uygulama Adil'in ve diğer arkadaşlarının çektiği otelleri **otomatik atlar**, sadece senin 34 bölgende tarama yapar ve bitince ana dizinde kendi adına temiz teslim dosyanı otomatik oluşturur: **`<adin>-extracted-data/all_reviews_deduplicated.csv`**!
-3. Çekim bitince **`6` yazıp Enter'a bas** *(Çakışma Kayıt Defterini Güncelle)*.
-4. Çıkmak için **`0`** yaz.
+1. `1` — Profil ve API anahtarı yapılandırması:
+   - Kullanıcı adını girin (`metehan`, `aysegul` veya `umut`). Şehir slotu kullanıcı adına göre otomatik atanır.
+   - `SERPER_API_KEY` (ve varsa diğer anahtarları) girin. Değerler yalnızca yereldeki `.env` dosyasına yazılır; `.gitignore` kapsamındadır.
+2. `2` — Veri toplama:
+   - Kaynak olarak `serper` (veya birden fazla anahtar tanımlandıysa `all`) girin.
+   - Yorum limiti için `Enter` ile varsayılan değeri (`40000`) onaylayın.
+   - Çıktılar ham olarak `team_data/contributors/<kullanici>/` altına, tekilleştirilmiş teslim formatında ise `<kullanici>-extracted-data/all_reviews_deduplicated.csv` dosyasına yazılır.
+3. `6` — Ortak çakışma kayıt defterini güncelleme (`team-sync`).
+4. `0` — Çıkış.
 
-### 4️⃣ Topladığın Veriyi GitHub'a Gönder
+### 4. Değişiklikleri Depoya Gönderme
+
 ```bash
 git pull
 python main.py team-sync
-git add team_data/ <adin>-extracted-data/
-git commit -m "Add <adin> hotel reviews"
+git add team_data/ <kullanici>-extracted-data/
+git commit -m "Add <kullanici> hotel reviews"
 git push
 ```
 
----
+## Ekip Verilerini Birleştirme
 
-## 🧩 4 Kişinin Verisini Tek Teslim CSV'sinde Birleştirme
-
-Herkes `git push` yaptıktan sonra herhangi biriniz şu 2 komutu çalıştırır:
+Tüm ekip üyeleri verilerini gönderdikten sonra tekilleştirilmiş nihai teslim dosyası (`YorumID,Yorum,Yorumtarihi,Rating`) şu komutla oluşturulur:
 
 ```bash
 git pull
 python main.py team-merge
 ```
 
-Otomatik olarak tüm ekip üyelerinin verileri tekilleştirilir ve hocanın istediği kesin formatta (**`YorumID,Yorum,Yorumtarihi,Rating`**) şu dosyaya kaydedilir:
-- `team_data/export/team_otel_yorumlari.csv`
+Çıktı: `team_data/export/team_otel_yorumlari.csv`
 
----
+## Çakışma Önleme Mekanizması
 
-## 🛡️ Çakışma Koruması Nasıl Çalışıyor?
+- **Bölge ayrımı (`config/team_assignments.json`):** Her üye yalnızca kendisine atanan illerdeki sorguları çalıştırır.
+- **Otel kaydı (`team_data/shared_registry/scraped_hotels.json`):** Daha önce taranmış otel ID ve URL bilgileri saklanır; kayıtlı oteller API kredisi tüketilmeden atlanır.
+- **Yorum tekilleştirme (`team_data/shared_registry/seen_hashes.txt`):** Normalize edilmiş otel adı ve yorum metninden üretilen SHA-256 hash değerleri ile çapraz kaynak tekrarları engellenir.
+- **İzole katkı klasörleri:** Her üye yalnızca kendi klasörüne yazdığı için Git birleştirme çakışması oluşmaz.
 
-- **Ayrı klasörler:** Her öğrenci yalnızca `team_data/contributors/<adin>/` klasörüne yazar → Git'te dosya çakışması oluşmaz.
-- **Ortak otel kaydı (`team_data/shared_registry/scraped_hotels.json`):** Bir öğrencinin çektiği otel ID/URL/adı kaydedilir; diğer öğrenci o otele gelince **API kredisi harcamadan atlar**.
-- **Ortak yorum hash'i (`team_data/shared_registry/seen_hashes.txt`):** Aynı yorum farklı bir kaynaktan gelse bile ikinci kez kaydedilmez.
+## Mevcut Veri Özeti (`adil-extracted-data/`)
 
----
+Dosya: [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv) (41.792 tekil satır, 15.48 MB, UTF-8 `utf-8-sig`)
 
-## 📊 Depoda Şu An Hazır Olan Veri (`adil-extracted-data/`)
+| Kaynak | Yorum Sayısı | Asıl Platform | Kapsam |
+|---|---:|---|---|
+| Serper.dev API | 31.569 | Google Maps Türkiye (2011–2026) | 5 il, 100 otel |
+| Playwright (Chromium) | 7.128 | Google Maps Türkiye (2012–2026) | 17 il, 1.440 otel |
+| Hugging Face (`opdullah/turkish-google-maps-reviews`) | 3.095 | Google Maps Türkiye (2017–2025) | Türkiye geneli otel kategorisi |
+| **Toplam (Tekil)** | **41.792** | **Google Maps Türkiye** | **1.547 tesis, 0 tekrar** |
 
-Adil'in 3 bağımsız kaynaktan toplayıp tekilleştirdiği tüm yorumlar tek bir temiz CSV dosyasında birleştirilmiştir:
+## Testler
 
-- **[`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv)** — **41.792 tekil Türkçe otel yorumu** (`15.48 MB`, `YorumID,Yorum,Yorumtarihi,Rating`, 0 çakışma)
-
-| Bileşen (Birleştirilmiş) | Toplam Yorum | Asıl Kaynak | Erişim Aracısı | Kapsam |
-|---|---:|---|---|---|
-| Serper API | **31.569** | Google Maps Türkiye *(2011–2026)* | Serper.dev API | 5 şehir, 100 otel |
-| Playwright | **7.128** | Google Maps Türkiye *(2012–2026)* | Playwright (Chromium) | 17 şehir, 1.440 otel |
-| Hugging Face | **3.095** | Google Maps Türkiye *(2017–2025)* | `opdullah/turkish-google-maps-reviews` | Türkiye geneli otel filtresi |
-| **Toplam (Tek CSV)** | **41.792** | **Google Maps Türkiye** | **3 bağımsız kaynak (0 çakışma)** | **1.547 benzersiz tesis** |
+```bash
+python -m unittest discover -s tests -v
+```
