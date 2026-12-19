@@ -1,0 +1,19 @@
+# Secrets (ASLA GitHub'a gönderilmez)
+.env
+
+# Kişisel yerel çalışma klasörü (ham dosyalar, önbellek, aylık kota, tarayıcı profili)
+data/
+team_data/contributors/adil/
+
+# Tekrar üretilebilir birleşik ekip çıktıları ('python main.py team-merge' ile anında üretilir)
+team_data/merged/
+team_data/export/
+
+# Python / IDE
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+.vscode/
+.DS_Store

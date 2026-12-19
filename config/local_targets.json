@@ -1,0 +1,56 @@
+{
+  "_comment": "Yerel Türkçe otel/yorum siteleri için yapılandırılabilir hedefler. Etkinleştirmek için 'enabled': true yapın. robots.txt ve hız limitlerine dikkat edin.",
+  "json_targets": [
+    {
+      "id": "ornek_yerel_json",
+      "enabled": false,
+      "source_tag": "yerel_otel_api",
+      "hotel_name": "Örnek Otel",
+      "city": "Antalya",
+      "hotel_url": "https://ornek-site.com/otel/123",
+      "url_template": "https://ornek-site.com/api/hotels/123/reviews?page={page}&lang=tr",
+      "start_page": 1,
+      "max_pages": 20,
+      "delay_seconds": 2.5,
+      "respect_robots": true,
+      "rating_scale": 100,
+      "items_path": "data.reviews",
+      "headers": {
+        "Accept-Language": "tr-TR,tr;q=0.9"
+      },
+      "fields": {
+        "id": "id",
+        "text": "comment",
+        "rating": "score",
+        "date": "createdAt",
+        "title": "title",
+        "author": "user.name",
+        "hotel_name": "hotelName",
+        "city": "city"
+      }
+    }
+  ],
+  "playwright_css_targets": [
+    {
+      "id": "ornek_yerel_css",
+      "enabled": false,
+      "source_tag": "yerel_otel_web",
+      "hotel_name": "Örnek Otel",
+      "city": "Antalya",
+      "url_template": "https://ornek-site.com/otel/ornek-otel/yorumlar?sayfa={page}",
+      "start_page": 1,
+      "max_pages": 10,
+      "delay_seconds": 3.0,
+      "respect_robots": true,
+      "rating_scale": 5,
+      "selectors": {
+        "card": ".review-card",
+        "text": ".review-text",
+        "rating": ".review-rating",
+        "date": ".review-date",
+        "title": ".review-title",
+        "author": ".review-author"
+      }
+    }
+  ]
+}

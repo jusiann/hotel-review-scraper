@@ -1,0 +1,62 @@
+{
+  "_comment": "4 kişilik ekip için EŞİT ve çakışmasız şehir/bölge paylaşımı (kalan 102 bölge sorgusu Metehan / Ayşegül / Umut arasında 34 / 34 / 34 tam eşit bölünmüştür).",
+  "slots": {
+    "adil": {
+      "label": "Adil (Tamamlandı — 41.792 yorum)",
+      "target_queries": 8,
+      "cities": [
+        "Bursa",
+        "Sakarya",
+        "Afyonkarahisar",
+        "Yalova",
+        "Bolu"
+      ]
+    },
+    "metehan": {
+      "label": "Metehan (34 bölge — Ege & Termal: Muğla, İzmir, Balıkesir, Aydın, Denizli, Kütahya)",
+      "target_queries": 34,
+      "cities": [
+        "Muğla",
+        "İzmir",
+        "Balıkesir",
+        "Aydın",
+        "Denizli",
+        "Kütahya"
+      ]
+    },
+    "aysegul": {
+      "label": "Ayşegül (34 bölge — Akdeniz & Kuzey Ege: Antalya, Çanakkale, Mersin, Adana)",
+      "target_queries": 34,
+      "cities": [
+        "Antalya",
+        "Çanakkale",
+        "Mersin",
+        "Adana"
+      ]
+    },
+    "umut": {
+      "label": "Umut (34 bölge — İstanbul, Kapadokya, İç Anadolu, Karadeniz, Doğu/Güneydoğu)",
+      "target_queries": 34,
+      "cities": [
+        "İstanbul",
+        "Nevşehir",
+        "Ankara",
+        "Trabzon",
+        "Kocaeli",
+        "Eskişehir",
+        "Konya",
+        "Kayseri",
+        "Rize",
+        "Ordu",
+        "Samsun",
+        "Bartın",
+        "Erzurum",
+        "Kars",
+        "Gaziantep",
+        "Şanlıurfa",
+        "Mardin",
+        "Van"
+      ]
+    }
+  }
+}

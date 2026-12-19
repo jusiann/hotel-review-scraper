@@ -1,0 +1,8 @@
+# Çekirdek API toplayıcıları (SerpApi, Outscraper, Apify, TripAdvisor API, Google Places, Local JSON)
+# Python standart kütüphanesi ile çalışır — zorunlu dış paket gerekmez.
+#
+# İsteğe bağlı: Sadece tarayıcı tabanlı Playwright toplayıcısını (playwright_gmaps / playwright_css)
+# kullanmak isterseniz aşağıdaki satırı kurun:
+#   pip install playwright
+#   playwright install chromium
+playwright>=1.45.0
