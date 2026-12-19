@@ -87,6 +87,8 @@ python main.py team-merge
 
 ## Mevcut Veri Özeti (`adil-extracted-data/`)
 
+### Ana Otel Yorumları (`all_reviews_deduplicated.csv`)
+
 Dosya: [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv) (41.792 tekil satır, 15.48 MB, UTF-8 `utf-8-sig`)
 
 | Kaynak | Yorum Sayısı | Asıl Platform | Kapsam |
@@ -95,6 +97,15 @@ Dosya: [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/
 | Playwright (Chromium) | 7.128 | Google Maps Türkiye (2012–2026) | 17 il, 1.440 otel |
 | Hugging Face (`opdullah/turkish-google-maps-reviews`) | 3.095 | Google Maps Türkiye (2017–2025) | Türkiye geneli otel kategorisi |
 | **Toplam (Tekil)** | **41.792** | **Google Maps Türkiye** | **1.547 tesis, 0 tekrar** |
+
+### Ek Akademik Veri Seti (`HUMIRSentimentDatasets.csv`)
+
+Dosya: [`adil-extracted-data/HUMIRSentimentDatasets.csv`](adil-extracted-data/HUMIRSentimentDatasets.csv) (65.000 satır, 22.33 MB, ayraç: `;`)
+
+- **Kurum:** Hacettepe Üniversitesi HUMIR Laboratuvarı (*Turkish Sentiment Analysis Dataset — TSAD*)
+- **İçerik:** 11.600 Türkçe otel yorumu (`Type == "Hotel Review"`, `otelpuan.com` kaynaklı) ve 53.400 Türkçe film yorumu (`Type == "Movie Review"`, `beyazperde.com` kaynaklı); `Positive`/`Negative` sınıflı.
+- **Hugging Face:** https://huggingface.co/datasets/Alaettin/Humir-Sentiment-Datasets
+- **Detaylar ve kaynakça:** [`adil-extracted-data/README.md`](adil-extracted-data/README.md)
 
 ## Testler
 
