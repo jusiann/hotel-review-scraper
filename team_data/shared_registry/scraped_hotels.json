@@ -1,19 +1,26 @@
 {
-  "updated_at": "2026-12-19T11:19:49+00:00",
-  "total_unique_hotels": 3086,
-  "total_seen_reviews": 41792,
+  "updated_at": "2026-12-20T10:59:23+00:00",
+  "total_unique_hotels": 3302,
+  "total_seen_reviews": 71501,
   "hotel_ids": [
+    "0x14b01557aaaaaaab:0xba1a50a8af7dda10",
     "0x14b03365a2b28bff:0xe4e4421eeb61e832",
     "0x14b0349d92111277:0x972d935f9598ed2b",
     "0x14b0400667a07a73:0xf83d8c82c58e38c3",
     "0x14b040104d02622f:0x283d3c5b7a5498e5",
     "0x14b040172fca6ef5:0xe1d34859d5b9966e",
+    "0x14b040392d15d255:0x9ae424d6d0d70566",
     "0x14b040393a3d836b:0x8521fbc75ca2cd87",
     "0x14b040394fed96a9:0x74c3884cd8224591",
     "0x14b0403f06b0d95b:0xaea96372a90737df",
     "0x14b0403f3caa0a4b:0xae35d0cbfe7fb8c7",
     "0x14b0403f6fad4923:0x9d64a19e149b7c86",
+    "0x14b0403f75c1a813:0x1f1d10400b2bad3f",
     "0x14b0403fb1f5450d:0x7f70606b30f0ed29",
+    "0x14b0411f2061d889:0xdd611b1ab11ee734",
+    "0x14b041250ce36e25:0xc14bc391bdf5bbac",
+    "0x14b0412a9fde895d:0xae1db2bec4b0418c",
+    "0x14b0413a4c6b85a1:0x4ce8fce71ff714ca",
     "0x14b04143bc351c81:0x89b08314089a7bc8",
     "0x14b04153bb47ecc7:0x302d15a351ac85d",
     "0x14b0415eb3c697dd:0x92f1112b6cc6b07e",
@@ -25,21 +32,31 @@
     "0x14b041e103d9cafd:0x5e1cf971d2f2c852",
     "0x14b041f146335dfb:0x35f036180ea034e6",
     "0x14b05e64b06152f9:0x34f4a561072fc7b3",
+    "0x14b062b8f9a27b7b:0x232c01c8d27d33b4",
     "0x14b069827583665b:0x6efb10a2bcfc15b3",
     "0x14b0699b7857c9c9:0xe0dcad0ea594be7e",
     "0x14b07ecfd58d2b67:0xa141de5ab4b400d3",
     "0x14b07edbd7abc6f9:0x4e1348ba2bddcfcd",
+    "0x14b07edbdc58efef:0x6aac4ac91265e24d",
+    "0x14b07ef68fa15b4f:0x9552aa09ae2ac30b",
     "0x14b07f04683560ed:0xc602e444e230afc9",
     "0x14b07f96e6493351:0x395b9b4219bf5866",
+    "0x14b07f9dc5d7b013:0x919e7fa8d7ba5cdd",
     "0x14b07fe281639d17:0x29a9a584ee25d099",
+    "0x14b0865deb3b25c5:0x702ef039af33c369",
+    "0x14b0870ad60c6915:0x350796150f6bb495",
     "0x14b0870c00c22275:0x9802bdd6e5ff1424",
     "0x14b087564d5b41a5:0x4d4b1b8b206a53dd",
+    "0x14b08f4b7bbd5167:0x9720e5ddd69f98e0",
     "0x14b08f6d0aa6433d:0x97c309647dfc3395",
+    "0x14b08fa3956ab509:0xd287368cfe1c3c4b",
     "0x14b08fb4c4a43dfd:0xd3153a0a6dc238ad",
     "0x14b08fcdebfb09b7:0x10a1f3a6a01fc6c",
     "0x14b08fe15f54614d:0x2780f95647e581cc",
+    "0x14b08fe230f9b509:0xcad6b3b84eab44af",
     "0x14b08fe560f6dcbf:0xa1a11e8f03367f6a",
     "0x14b09018b5075fe1:0x9fc199230c171159",
+    "0x14b09018b5132823:0x7191902e276c7f23",
     "0x14b0901de427d4ad:0xbd1ff7fec1abc148",
     "0x14b0901fc0000001:0x580852c7d827e037",
     "0x14b091027e17a7c1:0xf6db4767ca756083",
@@ -64,8 +81,10 @@
     "0x14b0be6331f97a01:0x3b74a0d59833d953",
     "0x14b0bf41fdb758e5:0xb186b69ef170df39",
     "0x14b0bf6c4b235bfd:0x4720dff3fbceaa40",
+    "0x14b1077bab8365d1:0xe438596ef0a5a034",
     "0x14b1a91388be6df7:0x5f45d42848d3dc62",
     "0x14b1a979ce5cfb6b:0xae1c7fbda715baf9",
+    "0x14b1a98ca49e2d95:0xa4ce5fccea71ebd5",
     "0x14b1a9c5f3c8cc57:0x8d95321825b56514",
     "0x14b1a9c8cff17747:0x8d7975d6d7b84ede",
     "0x14b1a9cf00d4f337:0xb674205d97352237",
@@ -77,20 +96,27 @@
     "0x14b1a9cf9f05d305:0x875ac3837ecde1ac",
     "0x14b1a9cfc8a50603:0xed10e55a53554661",
     "0x14b1a9cff70df6e3:0x745c4336f238dd99",
+    "0x14b1a9d05ce94589:0x30b06d07c79037ad",
     "0x14b1a9d24ca9121b:0x23df14d1ae97e10",
     "0x14b1a9d7541790bf:0x1ec12b2b0b376821",
     "0x14b1a9dba2568bd9:0xd52ff9cc3ae2f543",
+    "0x14b1a9ddfba1c2a1:0x71440c49220a0669",
     "0x14b1a9e54c000001:0xe6a2ad85d147fd5",
     "0x14b1a9e6c0248a35:0xb7eee149eb7cb4f3",
+    "0x14b1a9e6c3027f37:0xaf7bfe7b374d4018",
     "0x14b1a9eb7f8e8529:0x723c1045a34c52ac",
     "0x14b1a9fcf74cc277:0x16c1613f05d481fb",
+    "0x14b1aa1b4349fc7f:0x80d8becadf56364",
     "0x14b1cc32e7c6e171:0x161a00c3fe810189",
     "0x14b1cc523bfd9467:0x9d5498854ba31f5e",
+    "0x14b1cc5cf7873849:0xcb82731a44853d46",
     "0x14b1cc5f56a30ce5:0xd3a9657bfb6b1345",
+    "0x14b1cce34c52d3cb:0x7f14140358a1dd65",
     "0x14b1cce3996d81b3:0x19b07f57c42dfbe8",
     "0x14b1cd002564a1b7:0xd33dcc59c2eed08b",
     "0x14b1cd1bbbe6c12f:0x957bb0d9525f373d",
     "0x14b1cd3abb79ef11:0xf00ffd04699feb22",
+    "0x14b1cd412d877125:0x27e42132b2573fb8",
     "0x14b1cd601eb433cf:0x237c020a5c92e18e",
     "0x14b1cd6a65626b65:0xbb9bad244d939f28",
     "0x14b1cd720e47c691:0xc0fb14822a4fc067",
@@ -100,7 +126,9 @@
     "0x14b1cdcdeca00bc9:0x8e293ba68ab9ef58",
     "0x14b1cdd19eff4cc5:0xb4ac2f8109232456",
     "0x14b1cdd2940f4eff:0x3e8d3c1486aeb839",
+    "0x14b1cdd2b93a6c9d:0x5b7c6e30d977e46c",
     "0x14b1cdd2d7f7a64b:0xb5276304ca7093f8",
+    "0x14b1cde477567559:0x4093c47388554790",
     "0x14b1cdfcd89c451d:0x904ac2790223f8be",
     "0x14b42e8dc32ad035:0xa1f0284d367a50b7",
     "0x14b42ee0bf2f6aef:0xb9d9b0ee9a50e088",
@@ -803,6 +831,7 @@
     "0x14c359470ef69721:0x27bf7ad9722f00c7",
     "0x14c35947276fad57:0x4e69569749aee7d7",
     "0x14c3594a0bb399d1:0x39356a124fc31b25",
+    "0x14c35968f820513f:0xdf9c1e5685c5e142",
     "0x14c35969e855efd1:0x4acc129c3569834f",
     "0x14c3596cadd5eb25:0x9432241a1c5cffe7",
     "0x14c3596e5d7c992f:0xf7096ef2e9343c85",
@@ -832,8 +861,12 @@
     "0x14c35a1e5dd7a49d:0xa134a7aa658a19e5",
     "0x14c35bd0ac1be7b7:0xa18878b3b2a3ca34",
     "0x14c35e1510d73635:0x83bddddcc3850a9f",
+    "0x14c35e42ad42bf21:0x55bd4af64818998",
     "0x14c35e58f3840a2f:0x311c3be1b5b9d3af",
+    "0x14c35e5d8dbf9fdb:0x88aefba79daced8",
     "0x14c35e5fde73ca1d:0x4cdff56bb20dac78",
+    "0x14c35e69f1e6ca1d:0x4546b7104b0a8fc3",
+    "0x14c35ec0338ae48f:0x759873f8ed5eecd6",
     "0x14c35ec12aa795f3:0xf984a76565f08b81",
     "0x14c35ec217247d27:0xe1283a3ffcc5211d",
     "0x14c35ec3c8ccdc8b:0xf2c7ed424141a46c",
@@ -845,6 +878,7 @@
     "0x14c35ec8ebc686c7:0x1fe057b725b36bf5",
     "0x14c35ec8f98f99af:0xeb501b847124cb7a",
     "0x14c35eca41362121:0x6d6dc29399724fd9",
+    "0x14c35eca5baad109:0xf19c3508bddd3d5b",
     "0x14c35ecb2cce2d61:0xa383a1e2b5a683fa",
     "0x14c35ecb6607d369:0x2326c02a0dc26db8",
     "0x14c35ecc43837d73:0xece9c335e2f566aa",
@@ -875,6 +909,7 @@
     "0x14c3640d2c5d03a1:0xef9fda6b6ceea221",
     "0x14c3640dae339db3:0x7e8451d626f8facc",
     "0x14c3640e929d13fb:0x76c7fb7233450661",
+    "0x14c36472e19dca71:0x66491ad973605077",
     "0x14c3647962862ed3:0xe0b427ab6d156559",
     "0x14c3649038667d97:0x2f446499342263e",
     "0x14c364963956298b:0x9d2844080bd2b5fb",
@@ -886,6 +921,7 @@
     "0x14c37869aced3bd3:0xb4fee0f210a58940",
     "0x14c3787588b2645d:0x6d9917a3ba47025c",
     "0x14c37900689b8331:0x109f8747f50c83ee",
+    "0x14c37962d32c113b:0x267217873ccb2db5",
     "0x14c379661fc8dbe7:0xa71c5925aaa80246",
     "0x14c3797a618dd921:0xe4d9ec1f016964fe",
     "0x14c379958a8cbf77:0xc711e2f220f71df6",
@@ -922,7 +958,10 @@
     "0x14c382c736176f47:0x26d0225f23f3e6e5",
     "0x14c382cfddba2c01:0x99179c025c687094",
     "0x14c382d71ac138bb:0xb79be333e01c27d0",
+    "0x14c3833424640219:0xc32c69089b770f67",
     "0x14c3834615ef5585:0x95f9d59fc613fb3b",
+    "0x14c3834ac9360345:0x2a9e3540b419535",
+    "0x14c3834b0641ca15:0xaae4d74a58ea7219",
     "0x14c383ab2778e211:0xae24c81b86755a6f",
     "0x14c3850e59e055a7:0xaf9a027534b9ff32",
     "0x14c3851f8fed539f:0x408add5dd9ec325b",
@@ -978,19 +1017,25 @@
     "0x14c391fde956b919:0xf646af4ee73022af",
     "0x14c393e63a01d281:0xbdd6869245628b8f",
     "0x14c39476ef42267b:0x444fad03fc1001ff",
+    "0x14c39a93bd949d4d:0x6ff0033a71b58268",
     "0x14c39a97ad7d2b0d:0x7c77dcbbb5bdba7b",
     "0x14c39ac2ab869ba7:0xc3aefa4364cc085f",
+    "0x14c39aeec0d0fad1:0xabc8ca4300b8a569",
+    "0x14c39b157f5cf28d:0xa67e9dc6154cc33f",
+    "0x14c39b17549bf8d5:0x1e67f0bcfe687431",
     "0x14c39b1a40c4484b:0xb9d411e50fa2579b",
     "0x14c39b1f12a688e7:0xf2a026a4c878a74e",
     "0x14c39b21f8df639f:0x128ba939b06a2079",
     "0x14c39b2cd0fc9a2b:0xfb37c549e538b766",
     "0x14c39b4116cf3fc9:0x85416690e007cb29",
     "0x14c39b57ff0da651:0x512298f01a3b4bb2",
+    "0x14c39b586efa0d25:0x10d28a2708304cd7",
     "0x14c39b58f9acb3d5:0xa3be6bdb30c042e2",
     "0x14c39b76ebdd1ab1:0x82e916273ca5218",
     "0x14c39bc8e5edf701:0xe3289944371f1c20",
     "0x14c39be00396d74b:0x77d19ae48534c9b1",
     "0x14c39cad044cd709:0x107112eda14cc698",
+    "0x14c39cad8a0526af:0x4caaa17759c43d01",
     "0x14c3b57eaf5f64ff:0x7803d58fb8418b37",
     "0x14c3b5829cb4c0d7:0x3a27924e80379d75",
     "0x14c3b5d8d3fa68bd:0xb63cf61e656b45ad",
@@ -1093,6 +1138,7 @@
     "0x14c3cb3f71e1dfd7:0x318928489617dca7",
     "0x14c3cb6e0e56475f:0xfb09b24403417405",
     "0x14c3cbfe7afd17e5:0x74ba417c2cff569d",
+    "0x14c3f6503fffffff:0xf94478921599ce00",
     "0x14c4858d1ced20db:0x38165b7e2880148f",
     "0x14c4ace0011e57f9:0x590b636a617a0252",
     "0x14c5fff57180fb91:0xf521c9e7b3fd2959",
@@ -1375,8 +1421,30 @@
     "0x14cf235527e3ca87:0xacc93ace5625b4bc",
     "0x14cf557ce212478f:0x75a5f279b8f439df",
     "0x14cf56be210361d5:0x9d47c63522d53a99",
+    "0x14d338b971be0e59:0x301e152ee98d14df",
     "0x14d348b29b5ff8a3:0xdf421ea9fa8fbbe6",
     "0x14d34f97fd2bc765:0xc3fabb11a7b7b571",
+    "0x14d86322e4dfdb2f:0x91b8e5d74af4747a",
+    "0x14d865252e9f4791:0xd5170b6f7b968f7f",
+    "0x14d88c8a63755cd7:0xf6a6cfac565a549a",
+    "0x14d88cf1c2c4adaf:0xd47017948bb1094f",
+    "0x14d88d1f3a0a4193:0x4ba9215af649d2ef",
+    "0x14d88d8af1f50ee9:0x634c79f57c7a494e",
+    "0x14d8ec508dbff15b:0x197eb9dc37e544b4",
+    "0x14d8ed062d4778d1:0xd52767d28b254dc3",
+    "0x14d8ed50b3012177:0x1d305e0bfa495e91",
+    "0x14d8ed563a5e2b6b:0x6ff4d91560bd7440",
+    "0x14d8ed57601020ad:0x6285da9fed5d7ecc",
+    "0x14d8ed57b31b1485:0xe69565c212ab4781",
+    "0x14d8ed57c76639a5:0x456be9b98fd33ed",
+    "0x14d8ed57cdda5b51:0xa65f34811fee92d4",
+    "0x14d8ed57ec7bac03:0x81410e699743e803",
+    "0x14d8ed59c1558df9:0xba5a39a18dd6d300",
+    "0x14d8ed89bf8b4d67:0x7603ca19ba23b2e1",
+    "0x14d8ede81559e0ab:0xa98ad0a88d5c8af0",
+    "0x14d8edf7ef1d782d:0x27096b0d19b46a09",
+    "0x14d8f2b42aa0efd5:0xb18a18053c29b1b4",
+    "0x14d8f2b5d73feba7:0xed5d68d4f2d29e08",
     "0x14db5ed05e0f197b:0x31ed288b0bd27b51",
     "0x14dc7beaff8810ad:0x6937ff824acf66ab",
     "0x14dc908fffb7b1f5:0x44d54151d3993a94",
@@ -1452,6 +1520,44 @@
     "0x14dcaf0e45b1f69f:0x706755ff13b7299d",
     "0x14dcaf1dc13c50a5:0x670c6c2990da559",
     "0x14dcafb246cf65f9:0xdb5e32db1f07e8b0",
+    "0x15278a0683434695:0x558c52a560c0114c",
+    "0x15278a0f9fb92343:0x9da057f5ab3cd329",
+    "0x15278ae37f9873e1:0x422c40ab6e30151b",
+    "0x15278b0e07808039:0xa8a8c393c43930d1",
+    "0x15278b1f982af799:0x19eb18c0b4b88d72",
+    "0x15278b860cc78ad9:0x439649f3eb3ee99",
+    "0x1527f24b5ed7aa9f:0x3045263cdbda89b8",
+    "0x1527f307873bd7c9:0x3f063c11f220f7dd",
+    "0x1527f3090bb7f7d9:0x2bebec01d2fa1927",
+    "0x1527f30a2638a5df:0xf223ee404b8bd426",
+    "0x1527f34bf2a2b91d:0x762413bd0dc04b7a",
+    "0x1527f3604f5ac025:0x2eaf1e74d67b401c",
+    "0x1527f3b372a89943:0xfb90d0e54ed85544",
+    "0x1527f3b3808bc381:0x7e923254680bba64",
+    "0x1527f3b604aa8e13:0xa3681c7b6dd85f54",
+    "0x1527f3c34394d7b1:0xbbb8a84ebb993e49",
+    "0x1527f4aed3142665:0xa993f2d838c4eb57",
+    "0x1527f4af06a6e5cb:0x86a10b39265994bd",
+    "0x1528887470372c63:0x21a4feaeea8b9b5f",
+    "0x152888ab0090b0e1:0xf4dbeec33a795143",
+    "0x15288f0bfcb09547:0x62b9ead5170ce403",
+    "0x15288f22dcb08f75:0xfb616c4c108abbeb",
+    "0x15288f5709070ce3:0xd42098238a544950",
+    "0x15288f5941feecbd:0x692f1f0792f7d257",
+    "0x15288f5c4c6098fd:0x3ea1b8b6f2a507d2",
+    "0x15288f5cfa8c42bf:0x87601d7aa5f53a02",
+    "0x15288f5d5ab2be13:0x7b3b3cedc6d65fa6",
+    "0x15288f5dad6f120d:0x16ae53e9e4c6f74c",
+    "0x15288f5de76e9fe9:0x83b066bf19056bbd",
+    "0x15288f60779a9d47:0x379f7823b18d068b",
+    "0x15288f615a0cc38f:0xfbc457a2b35427e2",
+    "0x15288f627953ef83:0x6acd25fc28dd4c16",
+    "0x15288f6454e03261:0xaf6eea00fb96d624",
+    "0x15288f6924cb6ced:0x8805397eca8fea2c",
+    "0x15288f69c65cd3ab:0x40f7d807ee9c6673",
+    "0x15288f6bb539284b:0x588bda6717237392",
+    "0x15288f6e5d8146dd:0xb2fd984dc2cc5987",
+    "0x15288f710defd83f:0x7e38d6f531f148",
     "0x152a44e18f9c7655:0xa50ec75f63c0d38c",
     "0x152a5cd900a0df09:0x261fb2b1f86b7cf4",
     "0x152a5cdc4cb92b31:0xc3df11bc817720cc",
@@ -1532,205 +1638,597 @@
     "0x409fdfe2415edf57:0x27b116b8a31a7552",
     "0x409fe6b00e65ae51:0x3405540566119465",
     "10188210151778932554",
+    "10194308797132459742",
+    "10202115610170975508",
     "10216000797033755391",
     "10220397266848506214",
+    "10243784413908954968",
+    "10381179599878527901",
+    "1038689772825247701",
+    "10492964544970382557",
+    "10500395244052575354",
     "10507246409326245829",
     "10577375082768485983",
     "10604737754142969034",
+    "10642117871641958355",
+    "10759849418295001867",
+    "10771397381223036733",
+    "10889956639933176032",
+    "10893525112420101419",
+    "11031457346221535380",
     "11117438981989576598",
+    "11123205487966935922",
     "11142902651815737943",
+    "11161086281576285542",
     "11262809795278059134",
     "11333244918821108377",
+    "11336853860265434974",
+    "11358174972879885097",
+    "11619812994752708819",
+    "11646623710939873130",
+    "11774692542209613652",
+    "11798986662917194466",
+    "1184748988797863576",
     "11869996241048775943",
+    "11875534601133878229",
     "11898629585394853369",
     "11903226670306391253",
     "1191421087053583218",
     "1195432838531302166",
+    "11988358462274704084",
+    "11997199931448017727",
+    "1212183149961825495",
+    "12153178633878974673",
+    "12216806361540627184",
+    "12219377224465574743",
     "12237742654305021320",
     "12305172097405535187",
+    "12314203995457090073",
     "12355942682034189759",
+    "12378365964951528809",
     "12477724298252446394",
+    "12518901881212918649",
+    "12546380669337485708",
+    "12553169110931847367",
+    "12641298494017426980",
+    "12644980183935041560",
+    "12653428805469863730",
+    "12793064102262583732",
     "12826452189432188708",
+    "12897632367607044487",
     "12936377319033443685",
+    "1299405094231927500",
+    "13018832854071845974",
+    "13042108901177526592",
+    "13045716077322039338",
     "13048972878437416923",
+    "13053510917184066552",
     "13100978085864695171",
+    "13147168798542209591",
+    "13253778460997629171",
     "13318267615982216094",
+    "13390347267586807707",
+    "13410119525878061584",
+    "13428108604990739200",
     "1350325438182651248",
+    "13518589077914623784",
+    "13526746536915582537",
     "1357002383344111383",
+    "13627883670989422920",
     "13719210333515324182",
+    "13772837399398208086",
     "13823202980414136892",
     "1386643814873994102",
+    "13905730823724712039",
+    "13928441303298063276",
+    "13969623812378255917",
+    "14063731222060142439",
+    "14268217553966903241",
+    "14365302949248226119",
     "14380541283106106515",
+    "14616067244852724911",
+    "14664409893327682886",
     "14890373010525240566",
     "14980860025607314382",
     "15074417392380623487",
+    "15170153849007389771",
+    "15251833196240376645",
+    "15285384413707520336",
+    "15307761060198549839",
+    "15354754027985735551",
+    "15359359208145636803",
     "15434692608359439266",
+    "15565747795344364309",
     "15721479424621552700",
     "15755785151593293550",
     "15759474095693108100",
+    "15952061156577699636",
+    "16112786923785150786",
+    "161550475121491472",
     "16190760889510187026",
+    "16191610177526785369",
+    "16224281704100339997",
+    "1634335978812798796",
     "16345677754820224700",
+    "1639698662648218107",
+    "16444992372362027060",
+    "16493380435903113266",
+    "16579719851779585749",
     "16600989673015851048",
+    "16615298284464588673",
+    "16713003732481186112",
+    "16753942658473951071",
+    "17014721543473503159",
     "1704901396978544442",
+    "17103942223639256584",
+    "17266759651285705249",
     "17392053011977646287",
+    "17409848571168898395",
+    "17448051341276206118",
+    "17643958487421112643",
     "17663621210518137177",
+    "17671158736121535676",
+    "17773121318554326170",
+    "17887607788273547459",
+    "17961613782683340288",
     "18048210792509760131",
+    "18113878250211687403",
+    "18127218183455135044",
     "18134336247223796618",
+    "18141721555260155874",
     "18178346242616548617",
     "18337059427773609243",
+    "1837110053495456948",
+    "1867613686419983730",
+    "191934409245562165",
     "209871058771741839",
+    "2103284431518785169",
     "2116968435732260945",
+    "216965917435414621",
+    "2190984438251811889",
+    "2216099955514763297",
+    "2241966056751738175",
     "2358613037209977407",
+    "2424342526644951903",
     "2452424600127321881",
+    "2534402652339254196",
+    "2556920931965657486",
     "2642203460030057638",
+    "2770302590394248629",
     "2811897207037067458",
+    "2812897146279586313",
+    "2846549113466880460",
+    "2874458963793362872",
+    "2899540098688522469",
+    "3002112616968867993",
+    "304385084938776217",
     "3066459868620732807",
+    "312646799644767213",
+    "3164882655736633639",
     "3276534630113840467",
+    "3363940933832491036",
+    "3467232054352876767",
+    "3478228330042001848",
     "3505664216847861465",
+    "3508423989901932461",
+    "35528342953390408",
     "3738522131756104944",
     "3739393719208847629",
     "3788211917538928875",
+    "3815856620440635315",
+    "3821187826044351637",
+    "386136042840885656",
+    "3886665955373233382",
     "389505387005454149",
+    "3914275302774719714",
+    "4008054288081028747",
+    "4041518313015088271",
     "4052853712491962175",
+    "4091858277372883678",
+    "4116524414442509853",
+    "4133067791244679270",
+    "4320820836886632690",
     "4338478377918574717",
     "4361315605309900877",
+    "4513091397496408018",
+    "4541383322024081373",
+    "4653278840491427728",
     "4658534700715784574",
+    "4681447866254517875",
+    "4768257210510742811",
     "4881174099773141828",
+    "4991878517593116611",
     "4996931429684772521",
+    "5016885997228778677",
     "5184425880761815680",
     "5270867664237732777",
     "5338351972988508411",
+    "5411701885004610673",
     "5421540110021596440",
+    "5451925498471502575",
     "5496785967570601304",
+    "5524405426902547713",
+    "5539415909586545784",
+    "5541957411083326666",
+    "5569575648531993565",
+    "572549875970104174",
+    "580273775647744868",
+    "5846403423279991730",
     "5865849941260077898",
     "5927331335095160750",
     "6084426036883778817",
+    "615567883276832472",
+    "6164392860209647948",
+    "6195733230302726439",
     "6233865605851836016",
+    "6380433433405125522",
+    "6423602440612566627",
     "6512796668337406170",
+    "6592265110649562220",
     "667645313437162184",
+    "6685624229781065857",
     "6687499483454740012",
+    "6836480798358023283",
     "6850175803354375593",
+    "6865126476481813602",
     "6996508727208406919",
+    "7099320768036437708",
+    "7113975287344063491",
     "7135750164647215879",
+    "7155228003247212878",
     "7176358906882810418",
     "7302855730949492559",
+    "734230044304392298",
     "7348566445579530288",
     "7368200468117740793",
+    "7370451786414444663",
+    "74906679552113772",
+    "7579310815278781015",
+    "7686600891472142925",
+    "7695849103193623574",
     "7762813853976433480",
     "7868773754054200663",
+    "7897369413543199324",
     "7933091351614892583",
     "7933100256192397447",
+    "7951420629996721970",
+    "8065950482171265640",
+    "8067311518367970368",
+    "8083662511719826281",
+    "8161661932945409641",
     "8173027729753252341",
+    "8183480525813219107",
     "8190665276813484173",
+    "8231472110204900012",
     "8263777970033875550",
+    "8273435689930599409",
+    "8384650509528128921",
+    "8457030309053769092",
+    "8473650211869093078",
     "8477448478202804703",
+    "8503862733251523297",
+    "8512950898337532794",
     "8822623742019537858",
     "8871580173650017281",
+    "8879758082231918502",
+    "8884568264603007595",
     "8906448090845422324",
     "89133606719994435",
+    "8968879881697737339",
+    "9116501525923429068",
+    "9120407533482916452",
+    "9156965946955521381",
+    "9182945653707304233",
     "9229374914789670496",
+    "9313741351051061251",
     "9462551100765055656",
+    "9489197385814207421",
+    "9492987529809693343",
     "9543780280772676852",
+    "9593225514947104135",
+    "9614973712759342697",
+    "9701047412417205437",
+    "9753322912559784364",
+    "9754829205492021762",
+    "9761062812962196946",
+    "9801303380768844332",
+    "9921574101164129224",
+    "ChIJ-10zRvFBsBQR5jSgDhg28DU",
+    "ChIJ-9kQM8-psRQRQJlRbFiE8Oc",
+    "ChIJ-VJhsGResBQRs8cvB2Gl9DQ",
+    "ChIJ-Y1VwVnt2BQRANPWjaE5Wro",
     "ChIJ03Ob2qU8yhQRzlssQNK05s8",
+    "ChIJ0Q2JyFiRwxQR8Sta6uwl0XI",
+    "ChIJ0WWDq3sHsRQRNKCl8G5ZOOQ",
+    "ChIJ0XhHLQbt2BQRw00li9JnJ9U",
+    "ChIJ0_YA5AxkwxQRt5vsjhhvIOw",
+    "ChIJ0frQwO6awxQRaaW4AEPKyKs",
+    "ChIJ0y6GYnlkwxQRWWUVbasntOA",
+    "ChIJ0zvtrGl4wxQRQImlEPLg_rQ",
+    "ChIJ11x1Y4qM2BQRmlRaVqzPpvY",
     "ChIJ1WEDIb5WzxQRmTrVIjXGR50",
+    "ChIJ1bOs-VibwxQR4kLAMNtrvqM",
     "ChIJ1d2ABz2vzBQRTUjdj2-Bhjw",
+    "ChIJ1e-gKrTy2BQRtLEpPAUYirE",
+    "ChIJ1fibVBebwxQRMXRo_rzwZx4",
+    "ChIJ25-_jV1ewxQR2M7aebrvigg",
+    "ChIJ2YrHDIaLJxURme6zPp9kOQQ",
+    "ChIJ2fe3CwnzJxURJxn60gHs6ys",
+    "ChIJ2yDtHI2FxBQRjxSAKH5bFjg",
     "ChIJ353HA98VyhQRvGYQnVCD1-I",
+    "ChIJ36U4JgrzJxURJtSLS0DuI_I",
+    "ChIJ3UaBXW6PKBURh1nMwk2Y_bI",
+    "ChIJ3fK_LQSQwxQRctvxQXWQXZo",
     "ChIJ4RkGACmzzBQREtCKJj8jseA",
+    "ChIJ4XOYf-OKJxURGxUwbqtALEI",
+    "ChIJ4_YN98-psRQRmd048jZDXHQ",
+    "ChIJ4bCQAKuIKBURQ1F5OsPu2_Q",
+    "ChIJ4wwHCVePKBURUElUiiOYINQ",
     "ChIJ4yGMB8dtyhQR1XSRNJfBMKU",
     "ChIJ51dS_TgVyhQRkyxhCRvykcc",
+    "ChIJ5QyjVl_MsRQRRRNr-3tlqdM",
     "ChIJ5XOwxnEVyhQR-eVp95BsIKU",
+    "ChIJ5Y7F-AxkwxQRR9PP9OvOW8c",
     "ChIJ5xK9Le5tyhQRcO5Sdr0jg1Y",
+    "ChIJ6Q718YqN2BQRTkl6fPV5TGM",
+    "ChIJ6Z9u512PKBURvWsFGb9msIM",
     "ChIJ6eG7ma8VyhQR8DxCQBLm4TM",
+    "ChIJ7-9Y3Nt-sBQRTeJlEslKrGo",
     "ChIJ7-Tm-6U8yhQRZZVovaE-h7M",
+    "ChIJ7WA1aAR_sBQRya8w4kTkAsY",
+    "ChIJ7WzLJGmPKBURLOqPyn45BYg",
     "ChIJ8a0GIlYUyhQRMuJ1YWeMl2M",
     "ChIJ8f9sG98VyhQRg2LqnhcgePo",
+    "ChIJ922-iBOpsRQRYtzTSCjURV8",
     "ChIJ95SDOsNtyhQRCV03O5h1Rvw",
     "ChIJA4cGutL2yhQRYH7w7pVTFYA",
+    "ChIJA6x77Fft2BQRA-hDl2kOQYE",
     "ChIJA7j6Q98VyhQRchO9jyrHiBA",
+    "ChIJAQAATOWpsRQR1X8UXdgqag4",
+    "ChIJASy63c-CwxQRlHBoXAKcF5k",
     "ChIJBY4zDWQXzxQR-1j869WiFUo",
+    "ChIJBdMFn8-psRQRrOHNfoPDWoc",
     "ChIJBfDNsuSvzBQRz7CwPRH8XPE",
+    "ChIJCbVqlaOPsBQRSzwc_ow2h9I",
+    "ChIJCbX5MOKPsBQRr0SrTriz1so",
+    "ChIJCdGqW8pewxQRWz3dvQg1nPE",
     "ChIJCd_uSlI9yhQRdpOO7zNZPhM",
+    "ChIJCddMBK2cwxQRmMZMoe0ScRA",
+    "ChIJCxnAbX3NsRQRnZtKINhbEZA",
+    "ChIJDRJvrV2PKBURTPfG5OlTrhY",
+    "ChIJDSt9rZeawxQRe7q9tbvcd3w",
+    "ChIJDUX1sT9AsBQRKe3wMGtgcH8",
+    "ChIJE46qBLbzJxURVF_YbXscaKM",
+    "ChIJE6jBdT9AsBQRP60rC0AQHR8",
+    "ChIJE76yWl2PKBURpl_Wxu08O3s",
+    "ChIJE7DXxZ1_sBQR3Vy616h_npE",
     "ChIJESpBtOtmnUAR__JNJJmGxo0",
     "ChIJEcdb922vzBQR7qYXHh7Lp9o",
+    "ChIJF4eC6gZkwxQRKvBhNaexC7U",
+    "ChIJF51jgeJ_sBQRmdAl7oSlqSk",
     "ChIJFTQOqfkXzxQRj4y5sp2c6QI",
+    "ChIJFWBF2QxkwxQRzOoGdQxqCBI",
+    "ChIJFWkM1gqHsBQRlbRrDxWWBzU",
+    "ChIJFcpBBkuDwxQRGXLqWErX5Ko",
+    "ChIJGQJkJDSDwxQRZw93mwhpLMM",
     "ChIJGTqb06ypzBQRqeXpb5m2EF8",
+    "ChIJGbUuD26RwxQRa_peosNTTHs",
+    "ChIJGxKpTNKpsRQREH7pGk3xPQI",
     "ChIJH6TfAd4VyhQRMHAfdT9a-2U",
     "ChIJHU6lymA7yhQRDSnFhMb-5DM",
     "ChIJH_S0X56vzBQRB4O7yfdGB2M",
+    "ChIJHbmi8kvzJxURekvADb0TJHY",
+    "ChIJHcpz3l9ewxQReKwNsmv130w",
+    "ChIJHcrm8WlewxQRw48KSxC3RkU",
+    "ChIJIVgyTqeRwxQRHZYRCCXVIDk",
+    "ChIJIb9CrUJewxQRmImBZK_UWwU",
+    "ChIJIebav01fwxQRhKXcQUJoXXU",
+    "ChIJIygTtRiQsBQRI39sJy6QkXE",
+    "ChIJJ30kF8JewxQRHSHF_D86KOE",
+    "ChIJJQ36blibwxQR10wwCCeK0hA",
+    "ChIJJW7jDCVBsBQRrLv1vZHDS8E",
     "ChIJJWR8yyk7yhQRwosAkoxBcHo",
+    "ChIJJXGHLUHNsRQRuD9XsjIh5Cc",
+    "ChIJJcBaT2DzJxURHEB71nQery4",
+    "ChIJK-RiDKNBsBQR4sT4LqZMUjY",
     "ChIJK0rkXpSozBQRfbCMNRlfNTw",
+    "ChIJKYWOf-upsRQRrFJMo0UQPHI",
+    "ChIJL2ICTRBAsBQR5ZhUels8PSg",
     "ChIJL2KxLgBtyhQR08PntdPAxKo",
     "ChIJL2S6B9htyhQR2kCZRhAaYlo",
+    "ChIJL8HmuxvNsRQRPTdfUtmwe5U",
+    "ChIJL9vf5CJj2BQRenT0StfluJE",
     "ChIJLSg849EXzxQRopucmiYLM9Y",
+    "ChIJLXgd7_ft2BQRCWq0GQ1rCSc",
     "ChIJMc1mxqhtyhQRfrn-2aBwpkA",
     "ChIJN-LZ6KapzBQRT48rWZj0WGU",
+    "ChIJN37_D0JZwxQR8ti7kKij9js",
+    "ChIJN38Cw-apsRQRGEBNN3v-e68",
+    "ChIJN4IgR6ZBsBQRMteqPu8eWW4",
     "ChIJN949XsRtyhQRPCQuoD3qLdo",
+    "ChIJNTbXEBVewxQRnwqFw9zdvYM",
+    "ChIJNYokwOapsRQR87R860nh7rc",
+    "ChIJN_PUAM-psRQRNyI1l10gdLY",
+    "ChIJNwDmzfN7wxQR0xcO5dFlsJM",
+    "ChIJOYCABw6LJxUR0TA5xJPDqKg",
+    "ChIJOxEs02J5wxQRtS3LPIcXciY",
+    "ChIJP1Eg-GhZwxQRQuHFhVYenN8",
+    "ChIJP9jvDXGPKBURSPEx9dY4fgA",
     "ChIJPRgUVuZtyhQRG3WsSWVSev4",
     "ChIJPxDfRt8VyhQRV01R7AmAM20",
+    "ChIJQ5mocrPzJxURRFXYTuXQkPs",
+    "ChIJQajScMN7wxQR0g3jfOlCdoc",
+    "ChIJQyO5nw-KJxURKdM8q_VXoJ0",
     "ChIJR05IBgA-yhQRfrZW_NWJTZw",
     "ChIJR2wT3LcXzxQRyFpgD-DzQwk",
     "ChIJR3bLVd4VyhQRfzrRLMAWM9E",
+    "ChIJR3fxz8ipsRQR3k6419Z1eY0",
+    "ChIJR52ad2CPKBURiwaNsSN4nzc",
+    "ChIJR5Ww_AuPKBURA-QMF9XquWI",
+    "ChIJRQM2yUqDwxQRNZVBC1TjqQI",
+    "ChIJRSlqUddBsBQRX3-a6RT2geg",
     "ChIJRVU7sHYWyhQR6yjPDqtukjQ",
     "ChIJRX-rwNQXzxQRRLPQb_tpvUM",
     "ChIJRbzSsNkXzxQRGJVeaQEuPUs",
+    "ChIJS0jEQBqbwxQRm1eiD-UR1Lk",
+    "ChIJS6b319LNsRQR-JNwygRjJ7U",
     "ChIJSQWQDBqvzBQR9SFc62ptbHE",
+    "ChIJSTiH91zMsRQRRj2FRBpzgss",
+    "ChIJSwqqPD9AsBQRx7h__svQNa4",
     "ChIJSyCQjPwVyhQRAW2Ybj45cFQ",
+    "ChIJSyg5tWuPKBURknMjF2fai1g",
+    "ChIJT1uhj_Z-sBQRC8MqrgmqUpU",
     "ChIJT6uVCzevzBQRFsN-PdUHlxA",
+    "ChIJTWFUX-GPsBQRzIHlR1b5gCc",
+    "ChIJTZ2UvZOawxQRaIK1cToD8G8",
     "ChIJTfQogfypzBQRRaeP9hXNZwU",
+    "ChIJU9uYB7vNsRQRaUa9QaY_b4U",
+    "ChIJUTNJ5pZ_sBQRZli_GUKbWzk",
+    "ChIJUVvazVft2BQR1JLuH4E0X6Y",
+    "ChIJUaYN_1ebwxQRsks7GvCYIlE",
     "ChIJV0PHYwA7yhQRqX5YEamqWEU",
+    "ChIJV8zI88WpsRQRFGW1JRgylY0",
     "ChIJVUGO4wSvzBQRSBO_LxIOu2s",
+    "ChIJV_aferyCwxQRvJwQpD6RPPU",
+    "ChIJVdIVLTlAsBQRZgXX0NYk5Jo",
     "ChIJVwkJ-tSvzBQRU40z4uKWeC0",
+    "ChIJWQ6-cbk40xQR3xSN6S4VHjA",
+    "ChIJWXVWd-TNsRQRkEdViHPEk0A",
+    "ChIJW_G_jVDs2BQRtETlN9y5fhk",
     "ChIJX6ncrskXzxQRSouNZnGvZ1E",
     "ChIJX9iLUs32yhQRUSiJfJP7YB0",
+    "ChIJXWSyiHV4wxQRXAJHuqMXmW0",
+    "ChIJXWrNeoW1yhQRcfwCJjE6Gks",
+    "ChIJXYnenypBsBQRjEGwxL6yHa4",
     "ChIJXaMI-yMVyhQROi_5n8kGqRc",
     "ChIJXfv9kudtyhQRxbdjg_A80ZE",
     "ChIJXyBytvNtyhQRZuHgCSol1o0",
+    "ChIJYTLgVGSPKBURJNaW-wDqbq8",
     "ChIJYxycecdtyhQRh4Do0aYIGG4",
+    "ChIJYyw3cHSIKBURX5uL6q7-pCE",
+    "ChIJZ02Lv4nt2BQR4bIjuhnKA3Y",
     "ChIJZ18bv80XzxQRVzo8mOyKo5o",
+    "ChIJZ1G9e0uPsBQR4Jif1t3lIJc",
+    "ChIJZ1ktgLmCwxQRY1YL02I4JVk",
     "ChIJZ3GLeq88yhQRQzoYBouqPAE",
+    "ChIJZ5T9O1LMsRQRXh-jS4WYVJ0",
     "ChIJZ8KvumA7yhQRP9-0g_qgPjg",
     "ChIJZS1Bt26vzBQRvzW8m2cgeas",
+    "ChIJZSYU0670JxURV-vEONjyk6k",
     "ChIJZTOXFN4VyhQRgFImy97H8kc",
+    "ChIJZWtiZWrNsRQRKJ-TTSStm7s",
     "ChIJZdNVBXgWyhQR9rxrSVw7pc4",
+    "ChIJZyuN1c9-sBQR0wC0tFreQaE",
+    "ChIJ_4uyomUzsBQRMuhh6x5C5OQ",
+    "ChIJ_ZhgTFyPKBUR0gel8ra4oT4",
+    "ChIJ____P1D2wxQRAM6ZFZJ4RPk",
     "ChIJ_f3e-CivzBQRGbcEKS7DCCI",
+    "ChIJa4M9OjlAsBQRh82iXMf7IYU",
     "ChIJaTNCGOcVyhQRhzkh8wBBjio",
+    "ChIJacqm_bTNsRQR1XbQsFz_FuY",
+    "ChIJayteOlbt2BQRQHS9YBXZ9G8",
+    "ChIJbR4fTDSQwxQReVuq1-4SvK0",
+    "ChIJc3qgZwZAsBQRwziOxYKMPfg",
+    "ChIJccqd4XJkwxQRd1Bgc9kaSWY",
     "ChIJcfU5fi9tyhQRpkxmQwz-qiQ",
     "ChIJcy3l80E-yhQRro9j5nEcQlI",
+    "ChIJd8JM9_ypsRQR-4HUBT9hwRY",
+    "ChIJdY-w3CKPKBUR67uKEExsYfs",
     "ChIJdaFqoG9LnUARjSCYWqwWq3E",
+    "ChIJdxIRkp00sBQRK-2YlV-TLZc",
+    "ChIJdyEBs1Dt2BQRkV5J-gteMB0",
+    "ChIJe-3VIM-psRQRbltkJRQb8gc",
+    "ChIJe3XYEQZkwxQRVlJYpKTyIr8",
+    "ChIJe3ui-bhisBQRtDN90sgBLCM",
     "ChIJeZnA_CzxyhQR9EzVqZlRcoQ",
     "ChIJefkDAg8XzxQRisNDrbwaqvs",
     "ChIJfZS-YAAVyhQRKLgJ3CaQYuY",
+    "ChIJf_xJQxuqsRQRZGP1reyLDQg",
+    "ChIJfxIHj7iCwxQRgVDYpdAbyFw",
+    "ChIJg-9TeWKPKBURFkzdKPwlzWo",
     "ChIJg3SJPyWvzBQR9CJMqVkPmns",
+    "ChIJgRw1vENBsBQRyHuaCBSDsIk",
     "ChIJgXvrWnttyhQRiC1_Ehsy1ak",
+    "ChIJgcOLgLPzJxURZLoLaFQykn4",
+    "ChIJh359luaPwxQRFRPSJCalBNg",
     "ChIJh7KauZE9yhQRwoBbmpzdBSc",
     "ChIJh8L8hdNtyhQRJ6q6j40AGG4",
+    "ChIJhRQbs1ft2BQRgUerEsJlleY",
     "ChIJhwBA5OZtyhQRuuqYsiPIKa0",
     "ChIJhzGVGwA7yhQRF4-VWnoK1RI",
+    "ChIJi74mEofEyhQRc6zomxAP4F4",
+    "ChIJiUXpXNCpsRQRrTeQxwdtsDA",
     "ChIJiWLTjuOvzBQRqCoVZhe8UYM",
+    "ChIJidhhIB9BsBQRNOcesRobYd0",
+    "ChIJj-SKM8BewxQR1uxe7fhzmHU",
     "ChIJj0cS4nxVzxQR3zn0uHnypXU",
+    "ChIJj8MMWmGPKBUR4idUs6JXxPs",
     "ChIJjeD9KQQXzxQRWMVl27aBSEw",
+    "ChIJjfJcfxWbwxQRP8NMFcadfqY",
+    "ChIJk0EKOh-N2BQR79JJ9lohqUs",
+    "ChIJkUefLiVl2BQRf4-We28LF9U",
+    "ChIJkcZHDnLNsRQRZ8BPKoIU-8A",
     "ChIJkfuAcfX_xRQRWSn9s-fJIfU",
     "ChIJlRPGCAA-yhQRLJbtKlnFzlw",
+    "ChIJlS2epIypsRQR1etx6sxfzqQ",
+    "ChIJlUZDgwaKJxURTBHAYKVSjFU",
+    "ChIJmfcqmB-LJxURco24tMAY6xk",
+    "ChIJn6rXXkvyJxURuIna2zwmRTA",
+    "ChIJnWw6udLNsRQRbOR32TBufFs",
     "ChIJo1KWzqU8yhQRFpsMYBxtZL4",
+    "ChIJoQNdLA1kwxQRIaLubGvan-8",
+    "ChIJoYVrTDpBsBQRyhT3H-f86Ew",
+    "ChIJocKh-92psRQRaQYKIkkMRHE",
     "ChIJoeA3zGRtyhQRhBPCWDHmtNo",
     "ChIJoy-j4v9tyhQRh28tSZ6XGGE",
     "ChIJoySow2I7yhQRBy3v-LCyuqQ",
+    "ChIJp-s_17Xy2BQRCJ7S8tRoXe0",
+    "ChIJp1XgWQ6FwxQRMv-5NHUCmq8",
+    "ChIJpTlmx1ft2BQR7TP9mJu-VgQ",
+    "ChIJpUFbTVaHsBQR3VNqIIsbS00",
+    "ChIJpyJIc8-psRQR3nINdmwzyTg",
+    "ChIJq-BZFejt2BQR8IpcjajQiqk",
+    "ChIJq6qqqlcVsBQRENp9r6hQGro",
     "ChIJq7pa53tonUARAbzODiovHns",
+    "ChIJq9NcxmmPKBURc2ac7gfY90A",
     "ChIJqXKOBYA-yhQRP4KBlQ96uyA",
     "ChIJqZ2P3ZOpzBQR-VwGkEkbQWY",
+    "ChIJr63EwvGM2BQRTwmxi5QXcNQ",
+    "ChIJrSAQYFft2BQRzH5d7Z_ahWI",
+    "ChIJrSovfhaRwxQRasAuzlWCMAo",
     "ChIJrc2kPNAXzxQRyozdE82YK5M",
+    "ChIJrdQn5B2QsBQRSMGrwf73H70",
+    "ChIJryYFiq2cwxQRAT3EWXehqkw",
+    "ChIJs50zrg1kwxQRzPr4JtZRhH4",
     "ChIJs_-4VRevzBQRlq-R9dkTSZo",
+    "ChIJsdeUQ8PzJxURST6Zu06ouLs",
     "ChIJtU7IQc32yhQRJA-jD0-2ALI",
+    "ChIJtwn7682PsBQRbPwBajofCgE",
+    "ChIJtyF6-G17wxQRJwlH64uq-1U",
     "ChIJuSwoV5KvzBQRnmM1YtX907g",
+    "ChIJv0KM-lyPKBURAjr1pXodYIc",
+    "ChIJv5AXVNepsRQRIWg3CysrwR4",
+    "ChIJv9z2YOWPsBQRan82A48eoaE",
     "ChIJvRib3eA9yhQRqaP74DbiJUk",
     "ChIJvRlgvXQXzxQRPKK0Sd_h1b8",
     "ChIJvT4ep7b6yhQRg2UkOigG0LU",
+    "ChIJvXB1vkV7wxQRteRz3zuPn0U",
     "ChIJvZMI2ZUVyhQRX857sJhiypI",
+    "ChIJvez-QVmPKBURV9L3kgcfL2k",
     "ChIJwS69e5NtyhQR2cYDCwifpjA",
+    "ChIJx-ri-GWRwxQRLeKk1tcS3sE",
+    "ChIJx-xHu1NBsBQRXcgaNVrRAgM",
+    "ChIJxSU7612GsBQRacMzrznwLnA",
     "ChIJxTp9ec8XzxQR2__3TrJDF7U",
     "ChIJxTq6nscXzxQRcPUM6tRRvRI",
+    "ChIJxUz_ntHNsRQRViQjCYEvrLQ",
+    "ChIJy-WmBq_0JxURvZRZJjkLoYY",
+    "ChIJy9NSTOPMsRQRZd2hWAMUFH8",
+    "ChIJyQug7M3NsRQRWO-5iqY7KY4",
     "ChIJyar1QVv7yhQRXlqRxkfWrnI",
-    "ChIJzWQAUfwVyhQRStfPUSfLY40"
+    "ChIJydc7hwfzJxUR3fcg8hE8Bj8",
+    "ChIJzWQAUfwVyhQRStfPUSfLY40",
+    "ChIJzzO0HmDNsRQRjuGSXAoCfCM"
   ],
   "hotel_keys": [
     "01novaotel",
@@ -1761,6 +2259,8 @@
     "adaevimu|çanakkale",
     "adakekiğipansiyon",
     "adakekiğipansiyon|çanakkale",
+    "adalunabozcaadaotel",
+    "adalunabozcaadaotel|çanakkale",
     "adalyaartside",
     "adalyaartside|antalya",
     "adalyabeyond",
@@ -1769,8 +2269,16 @@
     "adalyabliss|antalya",
     "adalyaelitelara",
     "adalyaelitelara|antalya",
+    "adamarinkarahanlı",
+    "adamarinkarahanlı|çanakkale",
     "adamarinotel",
     "adamarinotel|izmir",
+    "adanahiltonsa",
+    "adanahiltonsa|adana",
+    "adanaplazaotel",
+    "adanaplazaotel|adana",
+    "adanataşköprühotel",
+    "adanataşköprühotel|adana",
     "adanewdayresorthotel",
     "adanewdayresorthotel|aydın",
     "adapalasotelbüyükada",
@@ -1779,6 +2287,8 @@
     "adaparkhotel|aydın",
     "adatinyhousehotel",
     "adatinyhousehotel|çanakkale",
+    "adonisotel",
+    "adonisotel|antalya",
     "adortroiaotel",
     "adortroiaotel|çanakkale",
     "adrasandenizhotel",
@@ -1839,6 +2349,8 @@
     "alasonyaotelalaçatıbylamira|izmir",
     "alasuitesvillasyalıkavak",
     "alasuitesvillasyalıkavak|muğla",
+    "alaybeyadaevi",
+    "alaybeyadaevi|çanakkale",
     "alaçatıasmalıkonakotel",
     "alaçatıasmalıkonakotel|izmir",
     "alaçatıauraplushotel",
@@ -1875,12 +2387,16 @@
     "allinnhotel|istanbul",
     "almirahotelthermalspa",
     "almirahotelthermalspa|bursa",
+    "alpateşotelrestaurant",
+    "alpateşotelrestaurant|çanakkale",
     "alpekhotelantalyalara",
     "alpekhotelantalyalara|antalya",
     "altinersanhotelaltinkumdidim",
     "altinersanhotelaltinkumdidim|aydın",
     "altınkumoteldidim",
     "altınkumoteldidim|aydın",
+    "altınorfozhotelresortspa",
+    "altınorfozhotelresortspa|mersin",
     "alyahotelgöcek",
     "alyahotelgöcek|muğla",
     "amaracomfortresort",
@@ -1903,10 +2419,18 @@
     "anemonbursagönlüferahhotel|bursa",
     "anemonbursaotel",
     "anemonbursaotel|bursa",
+    "anemongrandadanaotel",
+    "anemongrandadanaotel|adana",
+    "anemonkentmersinotel",
+    "anemonkentmersinotel|mersin",
+    "anemoshotel",
+    "anemoshotel|çanakkale",
     "ankakyakaaparthotel",
     "ankakyakaaparthotel|muğla",
     "antalyaafrahotel",
     "antalyaafrahotel|antalya",
+    "antalyanunhotel",
+    "antalyanunhotel|antalya",
     "antikapartotel",
     "antikapartotel|muğla",
     "anzachotel",
@@ -1975,6 +2499,8 @@
     "asmalıotelaltınoluk|balıkesir",
     "aspathotelbodrumbeachrestaurant",
     "aspathotelbodrumbeachrestaurant|muğla",
+    "aspavaotel",
+    "aspavaotel|çanakkale",
     "aspenhotelçanakkale",
     "aspenhotelçanakkale|çanakkale",
     "assosaporthotel",
@@ -1987,10 +2513,18 @@
     "assosbiancasuites|çanakkale",
     "assoskartalyuvasihotel",
     "assoskartalyuvasihotel|çanakkale",
+    "assoskervansarayotel",
+    "assoskervansarayotel|çanakkale",
     "assoslapietrahotel",
     "assoslapietrahotel|çanakkale",
+    "assossardunyabutikotel",
+    "assossardunyabutikotel|çanakkale",
+    "assossunsetboutiquehotel",
+    "assossunsetboutiquehotel|çanakkale",
     "assostaşkonakbutikotel",
     "assostaşkonakbutikotel|çanakkale",
+    "assostroybeachhotel",
+    "assostroybeachhotel|çanakkale",
     "assostroyporthotel",
     "assostroyporthotel|çanakkale",
     "asteriabloomside",
@@ -2013,6 +2547,8 @@
     "aternaotel|izmir",
     "atikpalacehotel",
     "atikpalacehotel|istanbul",
+    "atlasbutikotel",
+    "atlasbutikotel|mersin",
     "atrohotel",
     "atrohotel|istanbul",
     "aurasiabeachhotel",
@@ -2023,6 +2559,8 @@
     "avantgarderefinedhotelyalıkavak|muğla",
     "avantgardeurbanhoteltaksim",
     "avantgardeurbanhoteltaksim|istanbul",
+    "avechotel",
+    "avechotel|çanakkale",
     "ayabutikbüyükada",
     "ayabutikbüyükada|istanbul",
     "aybelinnhotel",
@@ -2089,6 +2627,8 @@
     "bambuurla|izmir",
     "baranselgrup",
     "baranselgrup|antalya",
+    "barbarossahotel",
+    "barbarossahotel|mersin",
     "baruthemeraside",
     "baruthemeraside|antalya",
     "barışcanotel",
@@ -2151,6 +2691,8 @@
     "biadaoteli|çanakkale",
     "birpakunduotel",
     "birpakunduotel|antalya",
+    "bisalkımbozcaadaotel",
+    "bisalkımbozcaadaotel|çanakkale",
     "bitezadamotelbodrumbitez",
     "bitezadamotelbodrumbitez|muğla",
     "bitezgardenlifehotelsuites",
@@ -2207,8 +2749,12 @@
     "bozcaadaaksoyotelotelleri|çanakkale",
     "bozcaadabizotel",
     "bozcaadabizotel|çanakkale",
+    "bozcaadafreshotel",
+    "bozcaadafreshotel|çanakkale",
     "bozcaadavitisotel",
     "bozcaadavitisotel|çanakkale",
+    "bozcaadaöykübutikotel",
+    "bozcaadaöykübutikotel|çanakkale",
     "boğazbungalovsapanca",
     "boğazbungalovsapanca|sakarya",
     "bucakaparthotelgöcekinlicebeach",
@@ -2241,6 +2787,8 @@
     "cafedumankaya",
     "caglarmyhouseaparthotel",
     "caglarmyhouseaparthotel|muğla",
+    "calamiehotelbeachclub",
+    "calamiehotelbeachclub|mersin",
     "calderahotel",
     "calderahotel|nevşehir",
     "calimerasideresort",
@@ -2291,6 +2839,8 @@
     "casafloryaotel|istanbul",
     "casaküçükköy",
     "casaküçükköy|balıkesir",
+    "casalitahotelbeach",
+    "casalitahotelbeach|mersin",
     "casalymaayvalık",
     "casalymaayvalık|balıkesir",
     "casamarebodrum",
@@ -2301,6 +2851,8 @@
     "casasurantalya|antalya",
     "casatuaotelerdek",
     "casatuaotelerdek|balıkesir",
+    "castivalhotel",
+    "castivalhotel|antalya",
     "castleoldtownhotel",
     "castleoldtownhotel|antalya",
     "catamaranotel",
@@ -2349,6 +2901,8 @@
     "clubhotelphaselisrosetekirova|antalya",
     "clubhotelrama",
     "clubhotelrama|antalya",
+    "clubhotelsera",
+    "clubhotelsera|antalya",
     "clubhotelturanprinceworldhotel",
     "clubhotelturanprinceworldhotel|antalya",
     "clubmarcopolo",
@@ -2373,6 +2927,8 @@
     "cooksclubadakoymarmaris|muğla",
     "cordelioapartkarşıyakagünlükkiralıkev",
     "cordelioapartkarşıyakagünlükkiralıkev|izmir",
+    "corendongrandparklara",
+    "corendongrandparklara|antalya",
     "corendonplayakemer",
     "corendonplayakemer|antalya",
     "corneliadiamondgolfresortspa",
@@ -2417,6 +2973,8 @@
     "crystalprestigeelite|antalya",
     "crystalsunset",
     "crystalsunset|antalya",
+    "crystaltatbeach",
+    "crystaltatbeach|antalya",
     "crystalwaterworldresortspa",
     "crystalwaterworldresortspa|antalya",
     "cullinanbelek",
@@ -2433,6 +2991,8 @@
     "cundataşotelbytaze|balıkesir",
     "cundauzunotel",
     "cundauzunotel|balıkesir",
+    "curahotel",
+    "curahotel|çanakkale",
     "cvkparkbosphorushotelistanbul",
     "cvkparkbosphorushotelistanbul|istanbul",
     "dalgıçoteltürkbükü",
@@ -2477,6 +3037,8 @@
     "dbdalaçatı|izmir",
     "dcclubassosedengardenshotel",
     "dcclubassosedengardenshotel|çanakkale",
+    "dedemanadana",
+    "dedemanadana|adana",
     "dedemankemerresort",
     "dedemankemerresort|antalya",
     "dedemhotel",
@@ -2485,6 +3047,8 @@
     "dedeminnmarinahotel|muğla",
     "delfihotelspawellness",
     "delfihotelspawellness|muğla",
+    "delphinimperialhotel",
+    "delphinimperialhotel|antalya",
     "delphinimperiallara",
     "delphinimperiallaraantalya",
     "delphinimperiallaraantalya|antalya",
@@ -2511,6 +3075,8 @@
     "değirmenburnuresidence|muğla",
     "diamondelitevespahotel",
     "diamondelitevespahotel|antalya",
+    "diamondexcellenceresortspa",
+    "diamondexcellenceresortspa|antalya",
     "diamondpremiumhotelspahotel",
     "diamondpremiumhotelspahotel|antalya",
     "diamondresortspahotel",
@@ -2545,14 +3111,22 @@
     "diplomatsuites|muğla",
     "divaapartotel",
     "divaapartotel|izmir",
+    "divanadana",
+    "divanadana|adana",
     "divanbodrum",
     "divanbodrum|muğla",
     "divanistanbul",
     "divanistanbul|istanbul",
+    "divanmersin",
+    "divanmersin|mersin",
     "dmarisbaymarmaris",
     "dmarisbaymarmaris|muğla",
     "dnahoteldalyan14adultonly",
     "dnahoteldalyan14adultonly|muğla",
+    "dobedanbeachresortcomfortside",
+    "dobedanbeachresortcomfortside|antalya",
+    "dobedanexclusivehotelbelek",
+    "dobedanexclusivehotelbelek|antalya",
     "docsboutiquehotelkemerantalya",
     "docsboutiquehotelkemerantalya|antalya",
     "dogathermalhealthspapamukkale",
@@ -2587,12 +3161,16 @@
     "durakotelbodrum|muğla",
     "duruhanımkonağı",
     "duruhanımkonağı|bursa",
+    "duvahikonaklama",
+    "duvahikonaklama|adana",
     "dönmezhoteldalyan",
     "dönmezhoteldalyan|muğla",
     "ecebutikotel",
     "ecebutikotel|muğla",
     "eceresortotel",
     "eceresortotel|muğla",
+    "echinuslarahotel",
+    "echinuslarahotel|antalya",
     "efehotelgöcek",
     "efehotelgöcek|muğla",
     "egepremiumhotel",
@@ -2662,6 +3240,8 @@
     "eskibağbutikhotel|istanbul",
     "eskidatçapansiyon",
     "eskidatçapansiyon|muğla",
+    "eskiotelcilerderneği",
+    "eskiotelcilerderneği|mersin",
     "esmaapartotel",
     "esmaapartotel|antalya",
     "esmanaotel",
@@ -2670,10 +3250,14 @@
     "ethnicaoldcityhotel|istanbul",
     "eurostarhoteloldcity",
     "eurostarhoteloldcity|istanbul",
+    "falconhotel",
+    "falconhotel|antalya",
     "fameresidencegöynük",
     "fameresidencegöynük|antalya",
     "fameresidencekemerspa",
     "fameresidencekemerspa|antalya",
+    "fameresidencelaraspa",
+    "fameresidencelaraspa|antalya",
     "feliciavillage",
     "feliciavillage|antalya",
     "fengarihotelgökçeadaotelrestoran",
@@ -2712,6 +3296,8 @@
     "foreresortspa|antalya",
     "formbacktermaloteltermaltesisleri",
     "formbacktermaloteltermaltesisleri|bursa",
+    "forumsuiteotel",
+    "forumsuiteotel|mersin",
     "fourhillshotel",
     "fourhillshotel|antalya",
     "fourseasonsaparthoteldalyan",
@@ -2732,6 +3318,8 @@
     "galatashotel|istanbul",
     "galyaotelalaçatı",
     "galyaotelalaçatı|izmir",
+    "gardenasminotel",
+    "gardenasminotel|mersin",
     "gardeniabeachhotel",
     "gardeniabeachhotel|antalya",
     "gardenparkbeldibihotel",
@@ -2746,6 +3334,8 @@
     "gençyazıcıhoteluludağ|bursa",
     "glamourhotelistanbulsirkeci",
     "glamourhotelistanbulsirkeci|istanbul",
+    "glamping",
+    "glamping|çanakkale",
     "gleamcollectionhotel",
     "gleamcollectionhotel|istanbul",
     "globaltermalotel",
@@ -2758,6 +3348,8 @@
     "gocekarionhotel|muğla",
     "goldenbeachbodrum",
     "goldenbeachbodrum|muğla",
+    "goldendeluxehotel",
+    "goldendeluxehotel|adana",
     "goldenstarhotel",
     "goldenstarhotel|muğla",
     "goldtwinsboutiquehotel",
@@ -2782,12 +3374,16 @@
     "grandarıhotel|afyonkarahisar",
     "grandasiasığacık",
     "grandasiasığacık|izmir",
+    "grandblackhotel",
+    "grandblackhotel|mersin",
     "grandcennetbeachotelakçay",
     "grandcennetbeachotelakçay|balıkesir",
     "granddidymahotel",
     "granddidymahotel|aydın",
     "grandeceotelçanakkale",
     "grandeceotelçanakkale|çanakkale",
+    "grandezelhotel",
+    "grandezelhotel|mersin",
     "grandgalatahotelspa",
     "grandgalatahotelspa|istanbul",
     "grandhotelderin",
@@ -2796,6 +3392,8 @@
     "grandhoteltemizel|balıkesir",
     "grandlavinhotel",
     "grandlavinhotel|antalya",
+    "grandmardinihotel",
+    "grandmardinihotel|mersin",
     "grandmaviotel",
     "grandmaviotel|izmir",
     "grandmilanohotelayvalıksarımsaklı",
@@ -2844,14 +3442,20 @@
     "gökçeadaheliospansiyon|çanakkale",
     "gökçeadamarmarospansiyon",
     "gökçeadamarmarospansiyon|çanakkale",
+    "gülhanmotelrestaurantbeach",
+    "gülhanmotelrestaurantbeach|çanakkale",
     "gümbethotel",
     "gümbethotel|muğla",
     "gümrükurla",
     "gümrükurla|izmir",
+    "gümüşotel",
+    "gümüşotel|çanakkale",
     "gümüşsuitespahotel",
     "gümüşsuitespahotel|aydın",
     "gündoğansuites",
     "gündoğansuites|muğla",
+    "güneyadanaoteli",
+    "güneyadanaoteli|adana",
     "güneşboutiquehoteloludeniz",
     "güneşboutiquehoteloludeniz|muğla",
     "güneşhotel",
@@ -2888,6 +3492,8 @@
     "harmancavehotel|nevşehir",
     "hawaiisuitebeachhotel",
     "hawaiisuitebeachhotel|antalya",
+    "hayaladaevi",
+    "hayaladaevi|çanakkale",
     "hayalpansiyonbüyükada",
     "hayalpansiyonbüyükada|istanbul",
     "hayhotelalsancak",
@@ -2918,6 +3524,8 @@
     "hmahotelsuites|antalya",
     "holabodrumbutikotel",
     "holabodrumbutikotel|muğla",
+    "holidayhotelmersin",
+    "holidayhotelmersin|mersin",
     "holidayinnantalyalara",
     "holidayinnantalyalara|antalya",
     "homerosbutikotel",
@@ -2944,6 +3552,8 @@
     "hotelcentrobodrum|muğla",
     "hoteldalos",
     "hoteldalos|muğla",
+    "hoteleylül",
+    "hoteleylül|mersin",
     "hotelfiestabeach",
     "hotelfiestabeach|aydın",
     "hotelgoldensun",
@@ -2968,6 +3578,8 @@
     "hotelkaryatitkaleiçi|antalya",
     "hotelkestanbol",
     "hotelkestanbol|çanakkale",
+    "hotellamos",
+    "hotellamos|mersin",
     "hotellotusspasportakyaka",
     "hotellotusspasportakyaka|muğla",
     "hotellunakas",
@@ -3014,6 +3626,8 @@
     "hurinurihotel|izmir",
     "huzurapart",
     "huzurapart|muğla",
+    "ibisadana",
+    "ibisadana|adana",
     "iboshotelsizmirizmirotellerialsancakizmirkonakfuar",
     "iboshotelsizmirizmirotellerialsancakizmirkonakfuar|izmir",
     "icarusalaçatı",
@@ -3024,6 +3638,8 @@
     "ichotelsvillas|antalya",
     "iconbeachsuiteshotel",
     "iconbeachsuiteshotel|muğla",
+    "idahouseassos",
+    "idahouseassos|çanakkale",
     "idaşhotel",
     "idaşhotel|muğla",
     "ilaydaavantgardehotel",
@@ -3106,6 +3722,8 @@
     "kalkansuitesrestaurantbarmore|antalya",
     "kamelyacollectionaishenclub",
     "kamelyacollectionaishenclub|antalya",
+    "kamelyacollectionselinhotel",
+    "kamelyacollectionselinhotel|antalya",
     "kapı46pansiyonyalıkavak",
     "kapı46pansiyonyalıkavak|muğla",
     "kapımotelağva",
@@ -3168,6 +3786,8 @@
     "keyfkonakhotel|aydın",
     "kianakaleiçi",
     "kianakaleiçi|antalya",
+    "kilikyahotel",
+    "kilikyahotel|mersin",
     "kilikyapalacegöynük",
     "kilikyapalacegöynük|antalya",
     "kimeraloungehotel",
@@ -3194,6 +3814,8 @@
     "kleopatrabluehawaiihotel|antalya",
     "kleopatralifehotel",
     "kleopatralifehotel|antalya",
+    "kolinhotelspaconventioncenter",
+    "kolinhotelspaconventioncenter|çanakkale",
     "konakhotelkaleiçi",
     "konakhotelkaleiçi|antalya",
     "konyaaltıhotel",
@@ -3204,6 +3826,8 @@
     "kortanotel|muğla",
     "kotrabaalaçatı",
     "kotrabaalaçatı|izmir",
+    "kozahoteladana",
+    "kozahoteladana|adana",
     "kozyholiday",
     "kozyholiday|antalya",
     "koçanlıköşkü",
@@ -3216,6 +3840,8 @@
     "kuluhanahotelvillas|antalya",
     "kumsalapartotel",
     "kumsalapartotel|muğla",
+    "kuzeyparkhotelarcenciel",
+    "kuzeyparkhotelarcenciel|çanakkale",
     "kuğuurla",
     "kuğuurla|izmir",
     "kuşadasıasenabeachotel",
@@ -3231,6 +3857,8 @@
     "kınalıadanisipansiyonrestoran",
     "kıvançhotelyalıkavak",
     "kıvançhotelyalıkavak|muğla",
+    "kızkalesimavidenizhotel",
+    "kızkalesimavidenizhotel|mersin",
     "laboutiquemaya",
     "laboutiquemaya|muğla",
     "ladenhotel",
@@ -3263,6 +3891,8 @@
     "laragardenhotelofficial|antalya",
     "larahotel",
     "larahotel|antalya",
+    "laraolymposhotel",
+    "laraolymposhotel|antalya",
     "laraparkhotel",
     "laraparkhotel|antalya",
     "laraworldhotelspa",
@@ -3359,6 +3989,8 @@
     "lunablancaresortspa|antalya",
     "lunaboutiquehotelkaleçi",
     "lunaboutiquehotelkaleçi|antalya",
+    "lunamareresortotel",
+    "lunamareresortotel|mersin",
     "lunariaguesthouse",
     "lunariaguesthouse|balıkesir",
     "lupiasuite",
@@ -3402,6 +4034,8 @@
     "marinahotelbodrum|muğla",
     "marinahotelizmir",
     "marinahotelizmir|izmir",
+    "marinahotelkızkalesi",
+    "marinahotelkızkalesi|mersin",
     "marinahotel|muğla",
     "marinayenifoçahotel",
     "marinayenifoçahotel|izmir",
@@ -3485,12 +4119,26 @@
     "meriçhotelturunç|muğla",
     "merkezpansiyonveotelayvalıksarımsaklı",
     "merkezpansiyonveotelayvalıksarımsaklı|balıkesir",
+    "mersinhiltonsa",
+    "mersinhiltonsa|mersin",
+    "mersinoteli",
+    "mersinoteli|mersin",
+    "mersinotelsavran",
+    "mersinotelsavran|mersin",
+    "mersinparkyalçınotelmersinhotels",
+    "mersinparkyalçınotelmersinhotels|mersin",
+    "mersinsultanhotel",
+    "mersinsultanhotel|mersin",
+    "mersinviphouseotel",
+    "mersinviphouseotel|mersin",
     "merveapartotel",
     "merveapartotel|antalya",
     "mervehanresidencehotel",
     "mervehanresidencehotel|muğla",
     "meskeninngöcekhotel",
     "meskeninngöcekhotel|muğla",
+    "metroshotelmersin",
+    "metroshotelmersin|mersin",
     "mevsimotelakyakaotel",
     "mevsimotelakyakaotel|muğla",
     "meydaniotel",
@@ -3511,8 +4159,12 @@
     "mimozabutikotelbüyükada|istanbul",
     "mimozakonyaaltı",
     "mimozakonyaaltı|antalya",
+    "minervahotelkızkalesi",
+    "minervahotelkızkalesi|mersin",
     "miotelalaçatı",
     "miotelalaçatı|izmir",
+    "miracleresorthotel",
+    "miracleresorthotel|antalya",
     "miradabluebozcaada",
     "miradabluebozcaada|çanakkale",
     "miradadelmarhotel",
@@ -3550,6 +4202,8 @@
     "modasuithotelkadıköy|istanbul",
     "mogonsexclusiveturkishbathspa",
     "mogonsexclusiveturkishbathspa|antalya",
+    "mojootelbeach",
+    "mojootelbeach|mersin",
     "molourla",
     "molourla|izmir",
     "momshotel",
@@ -3668,6 +4322,8 @@
     "no9otelerdek|balıkesir",
     "noashotelkaleiçi",
     "noashotelkaleiçi|antalya",
+    "nobeloteli",
+    "nobeloteli|mersin",
     "nostalgiaworld",
     "nostalgiaworld|antalya",
     "novaparkhotelside",
@@ -3748,6 +4404,8 @@
     "otelmayaafyon|afyonkarahisar",
     "otelmeşe",
     "otelmeşe|antalya",
+    "otelseyhan",
+    "otelseyhan|adana",
     "otelvestaliman",
     "otelvestaliman|izmir",
     "otelçağlapınar",
@@ -3772,6 +4430,8 @@
     "palmclubapartotel|aydın",
     "palmerabeachvillas",
     "palmerabeachvillas|antalya",
+    "palmiyesuitotel",
+    "palmiyesuitotel|mersin",
     "palmkonakhotel",
     "palmkonakhotel|antalya",
     "palmonhotel",
@@ -3790,6 +4450,8 @@
     "panoramaotel|çanakkale",
     "panulaparkhotel",
     "panulaparkhotel|izmir",
+    "paparunabutikhotel",
+    "paparunabutikhotel|çanakkale",
     "papazlıkhanhotel",
     "papazlıkhanhotel|balıkesir",
     "paradisebeachhotel",
@@ -3822,16 +4484,22 @@
     "perantehotel|istanbul",
     "perdikiabeachhotel",
     "perdikiabeachhotel|muğla",
+    "perihotel",
+    "perihotel|mersin",
     "periosbeachhouse",
     "periosbeachhouse|muğla",
     "perrelamerhotelresortspa",
     "perrelamerhotelresortspa|antalya",
+    "petrinogökçeadahotelkitchen",
+    "petrinogökçeadahotelkitchen|çanakkale",
     "petroshotel",
     "petroshotel|istanbul",
     "pgalataboutiquehotel",
     "pgalataboutiquehotel|istanbul",
     "piabutikotelsığacık",
     "piabutikotelsığacık|izmir",
+    "pinarelitehotel",
+    "pinarelitehotel|adana",
     "pineapansiyon",
     "pineapansiyon|antalya",
     "pinehousebywerdehotels",
@@ -3864,6 +4532,8 @@
     "portsideresorthotel|antalya",
     "posthaneotel",
     "posthaneotel|çanakkale",
+    "pozcuotel",
+    "pozcuotel|mersin",
     "premiernergisbeachhotel",
     "premiernergisbeachhotel|muğla",
     "privesidesuitespahotel",
@@ -3874,6 +4544,8 @@
     "pırathotel|antalya",
     "qellabeachhotelside",
     "qellabeachhotelside|antalya",
+    "qinnhotels",
+    "qinnhotels|antalya",
     "quarantehotel",
     "quarantehotel|çanakkale",
     "queenotel",
@@ -3892,12 +4564,18 @@
     "radissoncollectionhotelbodrum|muğla",
     "radissonhotelistanbulsultanahmet",
     "radissonhotelistanbulsultanahmet|istanbul",
+    "radissonhotelmersin",
+    "radissonhotelmersin|mersin",
     "raipremiumtekirovaresortspa",
     "raipremiumtekirovaresortspa|antalya",
     "rakastahotelconventioncenter",
     "rakastahotelconventioncenter|izmir",
     "ramadabursacekirgetermalspa",
     "ramadabursacekirgetermalspa|bursa",
+    "ramadahotelsuitesbywyndhamadana",
+    "ramadahotelsuitesbywyndhamadana|adana",
+    "ramadaresortbywyndhamkizkalesi",
+    "ramadaresortbywyndhamkizkalesi|mersin",
     "ramitoshotelturunçturunçmarmaris",
     "ramitoshotelturunçturunçmarmaris|muğla",
     "raoteltuzukururestaurantbar",
@@ -3960,6 +4638,8 @@
     "risusbeachresorthotelkuşadası|aydın",
     "rivahotelalsancak",
     "rivahotelalsancak|izmir",
+    "rivareşatbeyhotel",
+    "rivareşatbeyhotel|adana",
     "rivasmodabutikotel",
     "rivasmodabutikotel|istanbul",
     "rixosbeldibi",
@@ -4020,8 +4700,12 @@
     "safihotel|aydın",
     "safirtermalspaotel",
     "safirtermalspaotel|bursa",
+    "sahilmartıhotel",
+    "sahilmartıhotel|mersin",
     "salinashotelbodrum",
     "salinashotelbodrum|muğla",
+    "salkımotel",
+    "salkımotel|çanakkale",
     "salonikasuitessushibar",
     "salonikasuitessushibar|muğla",
     "sandybeachhotel",
@@ -4032,6 +4716,8 @@
     "sandıklıthermalparkresortspaconventioncenter|afyonkarahisar",
     "santanagocek",
     "santanagocek|muğla",
+    "saonbutikhotel",
+    "saonbutikhotel|mersin",
     "sapancabungalov",
     "sapancabungalov|sakarya",
     "sapancabungalovşifalıköy",
@@ -4054,6 +4740,8 @@
     "sasasapancahotelrestaurants|sakarya",
     "savirsuitotel",
     "savirsuitotel|antalya",
+    "saydamotel",
+    "saydamotel|adana",
     "saygınbeşiktaş",
     "saygınbeşiktaş|istanbul",
     "saylamsuites",
@@ -4121,8 +4809,12 @@
     "sevenseashotellife|antalya",
     "seybeachhotelspa",
     "seybeachhotelspa|antalya",
+    "seğmenhotel",
+    "seğmenhotel|çanakkale",
     "sheratonankarahotelconventioncenter",
     "sheratonankarahotelconventioncenter|ankara",
+    "sheratongrandadanahotel",
+    "sheratongrandadanahotel|adana",
     "sherwoodboğazkent",
     "sherwoodboğazkent|antalya",
     "sherwooddreamsresort",
@@ -4299,6 +4991,8 @@
     "swandorhotelsresortstopkapıpalace|antalya",
     "swissevinizhotel",
     "swissevinizhotel|antalya",
+    "swissinnhotelmersin",
+    "swissinnhotelmersin|mersin",
     "swissotelthebosphorusistanbul",
     "swissotelthebosphorusistanbul|istanbul",
     "swissoteluludagbursa",
@@ -4313,6 +5007,8 @@
     "sâdedikili|izmir",
     "süralresorthotel",
     "süralresorthotel|antalya",
+    "sürmeliadanahotel",
+    "sürmeliadanahotel|adana",
     "sığacıkadapansiyon",
     "sığacıkadapansiyon|izmir",
     "sığacıkolivehotel",
@@ -4366,6 +5062,8 @@
     "termalelithotel|yalova",
     "terrabellahotel",
     "terrabellahotel|nevşehir",
+    "theabies",
+    "theabies|çanakkale",
     "theasapancabungalov",
     "theasapancabungalov|sakarya",
     "thebayviewhotelkalkan",
@@ -4404,6 +5102,8 @@
     "thelandoflegendskingdomhotelbelek",
     "thelandoflegendskingdomhotelbelek|antalya",
     "thelandoflegendskingdomhotel|antalya",
+    "thelandoflegendskingdomotel",
+    "thelandoflegendskingdomotel|antalya",
     "theleahotel",
     "theleahotelsuite",
     "theleahotelsuite|aydın",
@@ -4444,6 +5144,8 @@
     "theprinthousehotel|istanbul",
     "thermalsarayhotelyalova",
     "thermalsarayhotelyalova|yalova",
+    "thesensedeluxehotel",
+    "thesensedeluxehotel|antalya",
     "thestaynisantasi",
     "thestaynisantasi|istanbul",
     "threebmarinehotel",
@@ -4518,6 +5220,8 @@
     "turvanhotel|istanbul",
     "tusanbeachresort",
     "tusanbeachresort|aydın",
+    "türkmenriversidehoteladana",
+    "türkmenriversidehoteladana|adana",
     "ukbeachhotelkiriş",
     "ukbeachhotelkiriş|antalya",
     "ulucityhotel",
@@ -4602,6 +5306,8 @@
     "villasonatahotel|antalya",
     "vissehotel",
     "vissehotel|bursa",
+    "vistahotel",
+    "vistahotel|mersin",
     "vitabellahotelresortspa",
     "vitabellahotelresortspa|muğla",
     "vitalthermalhotelyalovatermal",
@@ -4622,6 +5328,8 @@
     "volgahotelantalya|antalya",
     "volleyhotelizmir",
     "volleyhotelizmir|izmir",
+    "vonresortgoldencoast",
+    "vonresortgoldencoast|antalya",
     "voyagebelekgolfspa",
     "voyagebelekgolfspa|antalya",
     "voyagebodrum",
@@ -4640,6 +5348,8 @@
     "wasahotelalanya|antalya",
     "washingtonresorthotelspa",
     "washingtonresorthotelspa|antalya",
+    "watercastlesuites",
+    "watercastlesuites|mersin",
     "watersideresortspa",
     "watersideresortspa|antalya",
     "wbtravelmiarosaincekum",
@@ -4732,6 +5442,8 @@
     "yunusbeachhotel|muğla",
     "yunushotelölüdeniz",
     "yunushotelölüdeniz|muğla",
+    "yurdakulhotel",
+    "yurdakulhotel|çanakkale",
     "yörükalitesisleribüyükada",
     "yücelhotel",
     "yücelhotel|muğla",
@@ -4781,6 +5493,8 @@
     "çiralihotel|antalya",
     "çiçekaparthotel",
     "çiçekaparthotel|aydın",
+    "çukurovaparkotel",
+    "çukurovaparkotel|adana",
     "çınarbutikhotel",
     "çınarbutikhotel|antalya",
     "çınarbutikotelbodrum",
@@ -6253,92 +6967,260 @@
     "fid:0x409fdfe2415edf57:0x27b116b8a31a7552",
     "fid:0x409fe6b00e65ae51:0x3405540566119465",
     "http://1881atakonagi.com",
+    "http://bozcaadafreshotel.com",
+    "http://crownsidepalace.com",
+    "http://hotelholiday.com.tr",
+    "http://laraparkotel.com/tr",
+    "http://mardanpalace.com",
+    "http://mojootel.com",
+    "http://nunhotel.com",
+    "http://theabies.com.tr",
     "http://trendlifehotels.com",
     "http://triopalaziosapanca.com",
     "http://www.abantkartalyuvasiotel.com",
+    "http://www.adanariva.com",
+    "http://www.adonishotel.com",
     "http://www.agaoglumymountain.com.tr",
+    "http://www.aksoyotel.com",
+    "http://www.altinorfozhotel.com.tr",
+    "http://www.anemos.com.tr",
     "http://www.arazotel.com.tr",
+    "http://www.armidahotel.com",
     "http://www.armistishotel.com.tr",
+    "http://www.assoskervansaray.com",
+    "http://www.assostaskonak.com",
+    "http://www.azraapart.com",
     "http://www.baiahotels.com/montebaiauludag",
     "http://www.becerenotel.com",
+    "http://www.belekbeach.com",
+    "http://www.bisalkimbozcaada.com",
     "http://www.bluemudanyahotel.com.tr",
     "http://www.bofuludag.com",
+    "http://www.bozcaadabizotel.com",
+    "http://www.canakhotel.com",
+    "http://www.canakkalekervansarayhotel.com",
+    "http://www.castival.com",
+    "http://www.cinarlikasri.com",
+    "http://www.cukurovaparkotel.com.tr",
+    "http://www.duvahikonaklama.com",
     "http://www.egepremiumhotel.com",
+    "http://www.emirhotels.com",
+    "http://www.esidaotel.com",
+    "http://www.falconhotels.com",
+    "http://www.famehotels.com",
     "http://www.formbackthermalhotel.com",
+    "http://www.forumotel.com",
+    "http://www.gardenasminotel.com",
     "http://www.gencyazici.com",
     "http://www.globaltermalhotel.com",
+    "http://www.gokceadayakamozmotel.com.tr",
+    "http://www.goldendeluxehotel.com",
     "http://www.grandarihotel.com",
+    "http://www.grandeceotel.com",
     "http://www.hotelanatolia.com",
+    "http://www.hotelcura.com",
+    "http://www.hotellamos.com",
+    "http://www.hotelmarmara.com",
+    "http://www.idahouseassos.com",
+    "http://www.imrozotel.com",
     "http://www.kadikonagihotel.com",
     "http://www.kartalotel.com",
+    "http://www.kilikyahotel.com",
+    "http://www.kolinhotel.com",
     "http://www.lafontaineotel.com.tr",
+    "http://www.laragardenhotel.com",
     "http://www.lovahotel.com",
     "http://www.mavidenizbutikotel.com",
+    "http://www.maxxroyal.com",
     "http://www.mayaotel.com.tr",
     "http://www.maythermal.com",
+    "http://www.mdbarbaroshotel.com",
+    "http://www.mersinoteli.com.tr",
+    "http://www.metroshotel.com",
+    "http://www.moonlightcanakkale.com",
+    "http://www.nobeloteli.com",
     "http://www.oksijenzone.com",
     "http://www.orekoafyon.com",
+    "http://www.otelbozcaada.com",
+    "http://www.parkyalcinhotel.com",
+    "http://www.parlihotel.com",
+    "http://www.petrinogokceada.com",
+    "http://www.royalalhambrapalace.com",
+    "http://www.sahilmartihotel.com.tr",
     "http://www.sapancabungalov.com",
     "http://www.sapancanarlibahce.com",
+    "http://www.sealifehotels.com",
     "http://www.sehitoglukonagi.com",
     "http://www.senlerbutikotel.com",
+    "http://www.sensitivepremium.com",
+    "http://www.siamelegancehotels.com",
+    "http://www.sidestarhotels.com/resort",
     "http://www.soydanbusinesshotel.com",
     "http://www.soydanhotel.com",
+    "http://www.surfgokceada.com",
+    "http://www.temizayhotel.com",
     "http://www.termalelithotel.com.tr",
     "http://www.theberussa.com",
+    "http://www.thecityresidence.com",
     "http://www.tiaraotel.com",
     "http://www.townhotelmudanya.com",
+    "http://www.truvaotel.com",
     "http://www.velourhotel.com",
     "http://www.yalibahcemudanya.com.tr",
     "http://www.yildizotel.com.tr",
+    "https://adanataskopruhotel.com",
+    "https://adortroiahotel.shop",
     "https://all.accor.com/lien_externe.svlt",
+    "https://allinclusive-collection.com/en/hotel/rixos-downtown-antalya",
+    "https://allinclusive-collection.com/en/hotel/rixos-premium-belek",
+    "https://anemonhotels.com/hotel/adana",
     "https://anemonhotels.com/hotel/anemon-bursa-gonluferah",
     "https://anemonhotels.com/hotel/bursa",
+    "https://anemonhotels.com/hotel/mersin",
+    "https://assosaporthotels.com",
+    "https://avechotel.com.tr",
+    "https://barbarossahotel.com",
+    "https://biadaoteli.com",
     "https://blackbirdthermal.com",
     "https://bogazsapanca.com/otel",
+    "https://bozcaada-hotel-vitis.hotelrunner.com/bv3/search",
+    "https://business.google.com/v/_/07581766983402513578/1e67/_",
     "https://cabirdeluxe.com",
+    "https://clubhotelsera.com.tr",
+    "https://concordehotels.com/tr/oteller/concorde-deluxe-resort",
+    "https://corendonhotels.com.tr/corendon-grand-park-lara/en",
+    "https://crystalhotels.com.tr/en/hotels/crystal-family",
+    "https://crystalhotels.com.tr/en/hotels/crystal-tat-beach",
+    "https://crystalhotels.com.tr/en/hotels/crystal-waterworld",
+    "https://crystalhotels.com.tr/oteller/crystal-paraiso-verde",
+    "https://dobedanhotels.com/tr/oteller/dobedan-beach-resort-comfort-side",
+    "https://dobedanhotels.com/tr/oteller/dobedan-exclusive-hotel-spa",
+    "https://echinus.com.tr",
     "https://ertasoyakhotels.com.tr",
+    "https://goldencoast.vonresort.com/tr",
+    "https://grandmardinihotel.wixsite.com/www-grandmardiniotel",
     "https://greenmoringathermal.com",
+    "https://guneyoteladana.com",
+    "https://hoteleylul.tilda.ws",
     "https://kayahotels.com/tr/oteller/kaya-uludag",
+    "https://kulehotel.com",
+    "https://kuzeyparkhotel.com",
+    "https://lara-beach-homes.rezervasyonal.com",
+    "https://lunamareresortotel.com",
     "https://majestysapanca.com.tr",
     "https://marigold.com.tr/tr/home-tr",
+    "https://marmarospansiyon.com",
+    "https://mersinviphouse.com",
     "https://movenpick.accor.com/en/europe/turkey/bursa/hotel-thermal-spa-bursa.html",
     "https://mudanyakilicotel.com",
     "https://on7sapanca.com",
     "https://ozbutik.com",
+    "https://paparuna-butik-otel.hotelrunner.com",
+    "https://parionhotel.com",
+    "https://pinarelitehotel.com",
+    "https://portnature.com.tr",
+    "https://qinnhotels.com",
     "https://safirtermal.com",
     "https://sandiklihudaitermalotel.com",
     "https://sapancadidiotel.com",
     "https://sapancasifakoyu.com",
+    "https://savranotel.com.tr",
+    "https://saydamotel.com/tr",
     "https://termalsaray.com",
     "https://theasapancabungalov.com",
+    "https://thediamondhotels.com",
+    "https://troybeachhotel.com",
+    "https://troyportotel.com",
     "https://vitalthermal.com",
+    "https://www.adanaplazaotel.com",
+    "https://www.akrahotels.com/tr/oteller/akra-antalya",
+    "https://www.alaybeyadaevi.com",
+    "https://www.askahotels.com/aska-lara-resort-spa",
+    "https://www.aspenhotelcanakkale.com",
+    "https://www.assosedengardens.com/tr",
+    "https://www.atlasbutikotel.com.tr",
+    "https://www.barutlara.com/en",
+    "https://www.belazur.com.tr",
     "https://www.bellamudanya.com",
     "https://www.boyuguzel.com",
+    "https://www.bozcaadakonaklamayerleri.com/aspavaotel.html",
+    "https://www.bozcaadaoteller.com",
     "https://www.buyukabantoteli.com",
+    "https://www.corneliaresort.com/en/cornelia-diamond-luxury-golf-resort-spa-hotel-belek-antalya",
+    "https://www.dedeman.com/oteller/dedeman-adana",
+    "https://www.delphinhotel.com/tr/delphin-imperial",
+    "https://www.divan.com.tr/otel/divan-adana-otel",
+    "https://www.divan.com.tr/otel/divan-mersin-otel",
     "https://www.duruhanimkonagi.com.tr",
     "https://www.eliteworldhotels.com.tr/hotels/elite-world-grand-sapanca",
+    "https://www.fengari.com.tr",
+    "https://www.fitozbozcaada.com.tr",
     "https://www.goldibisuitbungalov.com.tr",
     "https://www.grandyazici.com",
+    "https://www.hilton.com/en/hotels/adahihi-adana-hiltonsa",
+    "https://www.hilton.com/en/hotels/ckzcddi-doubletree-canakkale",
     "https://www.hilton.com/en/hotels/krzdtdi-doubletree-afyonkarahisar",
+    "https://www.hilton.com/en/hotels/merhitw-mersin-hiltonsa",
     "https://www.hotelcelikpalas.com",
+    "https://www.hotelpanaya.com",
+    "https://www.ihg.com/crowneplaza/hotels/gb/en/antalya/aytya/hoteldetail",
+    "https://www.ihg.com/holidayinn/hotels/gb/en/antalya/aytlg/hoteldetail",
     "https://www.instagram.com/alaskabungalowsapanca",
+    "https://www.instagram.com/casalitahotelmersin",
+    "https://www.instagram.com/grandezelhotel",
+    "https://www.instagram.com/imrozkastrokonak",
+    "https://www.kamelyacollection.com/tr/aishen-club",
+    "https://www.kamelyacollection.com/tr/selin-hotel",
+    "https://www.karauzumbozcaada.com.tr",
     "https://www.karinnahotel.com",
+    "https://www.kayapalazzohotels.com/kaya-palazzo-golf-resort",
     "https://www.kircihotel.com",
+    "https://www.kizkalesiotel.com",
+    "https://www.kozahotel.com",
+    "https://www.laraolympos.com",
+    "https://www.limakhotels.com/limak-lara-deluxe-hotel-resort",
+    "https://www.marecasiabozcaada.com",
+    "https://www.marinaotelkizkalesi.com.tr",
+    "https://www.marriott.com/en-us/hotels/adasi-sheraton-grand-adana/overview",
     "https://www.marriott.com/en-us/hotels/yeium-ceylan-splendor-uludag-autograph-collection/overview",
+    "https://www.megasarayhotels.com/megasaray-westbeach-antalya",
+    "https://www.meydaniotel.com",
+    "https://www.minervahotel.tr",
+    "https://www.miraclehotel.com",
     "https://www.moodsapanca.com",
     "https://www.mudanyayildiz.com",
     "https://www.mutenakonaklama.com",
+    "https://www.mylosotel.com",
+    "https://www.orangecounty.com.tr/belek",
     "https://www.otelfiyat.com/otel/opium-hotel",
+    "https://www.otelseyhan.com.tr",
+    "https://www.palmbeachotel.com",
+    "https://www.pearlyhotel.com",
+    "https://www.radissonhotels.com/en-us/hotels/radisson-mersin",
+    "https://www.ramadaadana.com",
+    "https://www.ramadaresortkizkalesi.com",
     "https://www.richmondnua.com",
     "https://www.rubapalace.com",
+    "https://www.sahikakonukevi.com",
+    "https://www.salkimbutikotel.com",
     "https://www.sandikliparkhotel.com",
     "https://www.sapancavillasuite.com",
+    "https://www.sardunyaotel.com",
+    "https://www.segmenhotel.com",
+    "https://www.swandorhotels.com/swandor-topkapi-palace/home",
+    "https://www.swissinnmersin.com",
     "https://www.teslatravel.com/uludag-ski-resort",
+    "https://www.thelandoflegends.com/otel/kingdom-hotel",
+    "https://www.themarmarahotels.com/oteller/the-marmara-antalya",
+    "https://www.titanic.com.tr/titanic-deluxe-lara",
+    "https://www.tolstoyunbisikletigokceada.com",
+    "https://www.turkmenriversidehotel.com",
     "https://www.vissehotel.com",
+    "https://www.vistahotel.com.tr",
     "https://www.worlddreamssapanca.com",
     "https://www.wyndhamhotels.com/tr-tr/ramada/bursa-turkey/ramada-bursa-cekirge-thermal-and-spa",
-    "https://www.yankihotel.com"
+    "https://www.yankihotel.com",
+    "https://www.yesilevotel.com"
   ],
   "hotels_meta": {
     "cafedumankaya": {
@@ -6425,7 +7307,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 8
     },
@@ -6458,7 +7341,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 9
     },
@@ -6513,7 +7397,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -6535,7 +7420,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -6612,7 +7498,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7173,7 +8060,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7206,7 +8094,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7228,7 +8117,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7239,7 +8129,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7250,7 +8141,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7272,7 +8164,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7305,7 +8198,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7316,7 +8210,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7349,7 +8244,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7371,7 +8267,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7382,7 +8279,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7393,7 +8291,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7536,7 +8435,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7591,7 +8491,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7657,7 +8558,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7668,7 +8570,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -7679,7 +8582,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8020,7 +8924,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8086,7 +8991,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8163,7 +9069,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8185,7 +9092,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8218,7 +9126,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8229,7 +9138,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8240,7 +9150,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8251,7 +9162,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8273,7 +9185,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8295,7 +9208,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8306,7 +9220,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8427,7 +9342,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8768,7 +9684,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -8867,7 +9784,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -9021,7 +9939,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -20945,7 +21864,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -20967,7 +21887,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -20978,7 +21899,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -20989,7 +21911,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21000,7 +21923,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21022,7 +21946,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21055,7 +21980,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21066,7 +21992,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21077,7 +22004,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21088,7 +22016,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21110,7 +22039,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21132,7 +22062,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21187,7 +22118,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21198,7 +22130,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21209,7 +22142,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21220,7 +22154,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21231,7 +22166,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21242,7 +22178,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21253,7 +22190,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21308,7 +22246,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21319,7 +22258,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21330,7 +22270,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21341,7 +22282,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21363,7 +22305,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21374,7 +22317,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21385,7 +22329,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21396,7 +22341,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21429,7 +22375,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21440,7 +22387,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21451,7 +22399,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21473,7 +22422,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21484,7 +22434,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21495,7 +22446,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21528,7 +22480,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21539,7 +22492,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21550,7 +22504,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21583,7 +22538,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21594,7 +22550,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21605,7 +22562,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21616,7 +22574,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21627,7 +22586,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21638,7 +22598,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21649,7 +22610,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21660,7 +22622,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21671,7 +22634,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21682,7 +22646,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21693,7 +22658,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21704,7 +22670,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21726,7 +22693,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21737,7 +22705,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -21781,7 +22750,8 @@
         "adil"
       ],
       "sources": [
-        "playwright_gmaps"
+        "playwright_gmaps",
+        "serper_google_maps"
       ],
       "reviews": 5
     },
@@ -23357,6 +24327,1299 @@
         "serper_google_maps"
       ],
       "reviews": 507
+    },
+    "kolinhotelspaconventioncenter|çanakkale": {
+      "hotel_name": "Kolin Hotel Spa & Convention Center",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 364
+    },
+    "assoskervansarayotel|çanakkale": {
+      "hotel_name": "Assos Kervansaray Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 514
+    },
+    "assostroybeachhotel|çanakkale": {
+      "hotel_name": "Assos Troy Beach Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 561
+    },
+    "avechotel|çanakkale": {
+      "hotel_name": "AVEC Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 438
+    },
+    "yurdakulhotel|çanakkale": {
+      "hotel_name": "Yurdakul Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 493
+    },
+    "seğmenhotel|çanakkale": {
+      "hotel_name": "Seğmen Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 529
+    },
+    "curahotel|çanakkale": {
+      "hotel_name": "CURA HOTEL",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 425
+    },
+    "assossunsetboutiquehotel|çanakkale": {
+      "hotel_name": "Assos Sunset Boutique Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 476
+    },
+    "kuzeyparkhotelarcenciel|çanakkale": {
+      "hotel_name": "Kuzey Park Hotel Arc en Ciel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 399
+    },
+    "theabies|çanakkale": {
+      "hotel_name": "The Abies",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 357
+    },
+    "adalunabozcaadaotel|çanakkale": {
+      "hotel_name": "ADA LUNA BOZCAADA OTEL",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 317
+    },
+    "idahouseassos|çanakkale": {
+      "hotel_name": "Ida House Assos",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 256
+    },
+    "alpateşotelrestaurant|çanakkale": {
+      "hotel_name": "Alp Ateş Otel Restaurant",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 277
+    },
+    "anemoshotel|çanakkale": {
+      "hotel_name": "Anemos Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 214
+    },
+    "gülhanmotelrestaurantbeach|çanakkale": {
+      "hotel_name": "Gülhan Motel Restaurant & Beach",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 228
+    },
+    "petrinogökçeadahotelkitchen|çanakkale": {
+      "hotel_name": "Petrino Gökçeada Hotel & Kitchen",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 238
+    },
+    "bozcaadaöykübutikotel|çanakkale": {
+      "hotel_name": "Bozcaada Öykü Butik Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 270
+    },
+    "assossardunyabutikotel|çanakkale": {
+      "hotel_name": "Assos Sardunya Butik Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 224
+    },
+    "salkımotel|çanakkale": {
+      "hotel_name": "Salkım Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 257
+    },
+    "bisalkımbozcaadaotel|çanakkale": {
+      "hotel_name": "Bi Salkım Bozcaada Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 238
+    },
+    "gümüşotel|çanakkale": {
+      "hotel_name": "Gümüş Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 177
+    },
+    "aspavaotel|çanakkale": {
+      "hotel_name": "Aspava Otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 169
+    },
+    "adamarinkarahanlı|çanakkale": {
+      "hotel_name": "Adamarin Karahanlı",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 167
+    },
+    "bozcaadafreshotel|çanakkale": {
+      "hotel_name": "Bozcaada Fresh otel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 155
+    },
+    "paparunabutikhotel|çanakkale": {
+      "hotel_name": "Paparuna Butik Hotel",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 151
+    },
+    "alaybeyadaevi|çanakkale": {
+      "hotel_name": "Alaybey Ada Evi",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 88
+    },
+    "hayaladaevi|çanakkale": {
+      "hotel_name": "Hayal Ada Evi",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 29
+    },
+    "glamping|çanakkale": {
+      "hotel_name": "Glamping",
+      "city": "Çanakkale",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 25
+    },
+    "divanmersin|mersin": {
+      "hotel_name": "Divan Mersin",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 452
+    },
+    "mersinhiltonsa|mersin": {
+      "hotel_name": "Mersin HiltonSA",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 521
+    },
+    "altınorfozhotelresortspa|mersin": {
+      "hotel_name": "Altın Orfoz Hotel Resort & Spa",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 509
+    },
+    "sahilmartıhotel|mersin": {
+      "hotel_name": "Sahil Martı Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 428
+    },
+    "kilikyahotel|mersin": {
+      "hotel_name": "Kilikya Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 546
+    },
+    "hotellamos|mersin": {
+      "hotel_name": "Hotel Lamos",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 598
+    },
+    "mersinoteli|mersin": {
+      "hotel_name": "Mersin Oteli",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 265
+    },
+    "nobeloteli|mersin": {
+      "hotel_name": "Nobel Oteli",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 294
+    },
+    "swissinnhotelmersin|mersin": {
+      "hotel_name": "Swiss Inn Hotel Mersin",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 576
+    },
+    "radissonhotelmersin|mersin": {
+      "hotel_name": "Radisson Hotel Mersin",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 515
+    },
+    "vistahotel|mersin": {
+      "hotel_name": "Vista Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 158
+    },
+    "forumsuiteotel|mersin": {
+      "hotel_name": "Forum Suite Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 177
+    },
+    "barbarossahotel|mersin": {
+      "hotel_name": "Barbarossa Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 442
+    },
+    "anemonkentmersinotel|mersin": {
+      "hotel_name": "Anemon Kent Mersin Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 359
+    },
+    "grandezelhotel|mersin": {
+      "hotel_name": "Grand Ezel Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 378
+    },
+    "metroshotelmersin|mersin": {
+      "hotel_name": "Metros Hotel Mersin",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 436
+    },
+    "ramadaresortbywyndhamkizkalesi|mersin": {
+      "hotel_name": "Ramada Resort By Wyndham Kizkalesi",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 464
+    },
+    "mersinparkyalçınotelmersinhotels|mersin": {
+      "hotel_name": "Mersin Park Yalçın Otel & Mersin Hotels",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 381
+    },
+    "eskiotelcilerderneği|mersin": {
+      "hotel_name": "Eski Otelciler Derneği",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 394
+    },
+    "mersinsultanhotel|mersin": {
+      "hotel_name": "Mersin Sultan Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 242
+    },
+    "calamiehotelbeachclub|mersin": {
+      "hotel_name": "Calamie Hotel & Beach Club",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 337
+    },
+    "kızkalesimavidenizhotel|mersin": {
+      "hotel_name": "Kızkalesi Mavi Deniz Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 87
+    },
+    "saonbutikhotel|mersin": {
+      "hotel_name": "Saon Butik Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 364
+    },
+    "grandmardinihotel|mersin": {
+      "hotel_name": "Grand Mardini Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 303
+    },
+    "hoteleylül|mersin": {
+      "hotel_name": "Hotel Eylül",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 213
+    },
+    "pozcuotel|mersin": {
+      "hotel_name": "POZCU OTEL",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 245
+    },
+    "mojootelbeach|mersin": {
+      "hotel_name": "Mojo Otel Beach",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 323
+    },
+    "gardenasminotel|mersin": {
+      "hotel_name": "Garden Asmin Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 259
+    },
+    "mersinotelsavran|mersin": {
+      "hotel_name": "Mersin Otel Savran",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 232
+    },
+    "perihotel|mersin": {
+      "hotel_name": "Peri Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 200
+    },
+    "watercastlesuites|mersin": {
+      "hotel_name": "Watercastle Suites",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 244
+    },
+    "palmiyesuitotel|mersin": {
+      "hotel_name": "Palmiye Suit Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 206
+    },
+    "holidayhotelmersin|mersin": {
+      "hotel_name": "Holiday Hotel Mersin",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 207
+    },
+    "mersinviphouseotel|mersin": {
+      "hotel_name": "Mersin Vip House Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 139
+    },
+    "lunamareresortotel|mersin": {
+      "hotel_name": "Luna Mare Resort Otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 207
+    },
+    "grandblackhotel|mersin": {
+      "hotel_name": "Grand Black Hotel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 143
+    },
+    "casalitahotelbeach|mersin": {
+      "hotel_name": "Casalita Hotel & Beach",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 128
+    },
+    "atlasbutikotel|mersin": {
+      "hotel_name": "Atlas butik otel",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 151
+    },
+    "minervahotelkızkalesi|mersin": {
+      "hotel_name": "Minerva Hotel Kızkalesi",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 93
+    },
+    "marinahotelkızkalesi|mersin": {
+      "hotel_name": "Marina Hotel Kızkalesi",
+      "city": "Mersin",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 70
+    },
+    "divanadana|adana": {
+      "hotel_name": "Divan Adana",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 428
+    },
+    "adanahiltonsa|adana": {
+      "hotel_name": "Adana HiltonSA",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 549
+    },
+    "sheratongrandadanahotel|adana": {
+      "hotel_name": "Sheraton Grand Adana Hotel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 297
+    },
+    "sürmeliadanahotel|adana": {
+      "hotel_name": "Sürmeli Adana Hotel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 418
+    },
+    "anemongrandadanaotel|adana": {
+      "hotel_name": "Anemon Grand Adana Otel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 372
+    },
+    "ramadahotelsuitesbywyndhamadana|adana": {
+      "hotel_name": "Ramada Hotel & Suites by Wyndham Adana",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 392
+    },
+    "kozahoteladana|adana": {
+      "hotel_name": "KOZA HOTEL ADANA",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 511
+    },
+    "türkmenriversidehoteladana|adana": {
+      "hotel_name": "Türkmen Riverside Hotel Adana",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 523
+    },
+    "duvahikonaklama|adana": {
+      "hotel_name": "Duvahi Konaklama",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 64
+    },
+    "adanataşköprühotel|adana": {
+      "hotel_name": "ADANA TAŞKÖPRÜ HOTEL",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 359
+    },
+    "adanaplazaotel|adana": {
+      "hotel_name": "Adana Plaza Otel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 103
+    },
+    "çukurovaparkotel|adana": {
+      "hotel_name": "Çukurova Park Otel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 423
+    },
+    "goldendeluxehotel|adana": {
+      "hotel_name": "Golden Deluxe Hotel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 437
+    },
+    "saydamotel|adana": {
+      "hotel_name": "Saydam Otel",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 528
+    },
+    "rivareşatbeyhotel|adana": {
+      "hotel_name": "RİVA REŞATBEY HOTEL",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 391
+    },
+    "otelseyhan|adana": {
+      "hotel_name": "Otel Seyhan",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 337
+    },
+    "pinarelitehotel|adana": {
+      "hotel_name": "PINAR ELİTE HOTEL",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 550
+    },
+    "güneyadanaoteli|adana": {
+      "hotel_name": "Güney Adana Oteli",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 331
+    },
+    "dedemanadana|adana": {
+      "hotel_name": "Dedeman Adana",
+      "city": "Adana",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 309
+    },
+    "corendongrandparklara|antalya": {
+      "hotel_name": "Corendon Grand Park Lara",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 48
+    },
+    "clubhotelsera|antalya": {
+      "hotel_name": "Club Hotel Sera",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 52
+    },
+    "miracleresorthotel|antalya": {
+      "hotel_name": "Miracle Resort Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 111
+    },
+    "falconhotel|antalya": {
+      "hotel_name": "FALCON HOTEL",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 4
+    },
+    "adonisotel|antalya": {
+      "hotel_name": "Adonis Otel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 145
+    },
+    "qinnhotels|antalya": {
+      "hotel_name": "Qinn Hotels",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 323
+    },
+    "antalyanunhotel|antalya": {
+      "hotel_name": "Antalya Nun Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 65
+    },
+    "laraolymposhotel|antalya": {
+      "hotel_name": "Lara Olympos Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 177
+    },
+    "echinuslarahotel|antalya": {
+      "hotel_name": "Echinus Lara Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 101
+    },
+    "crystaltatbeach|antalya": {
+      "hotel_name": "Crystal Tat Beach",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 441
+    },
+    "vonresortgoldencoast|antalya": {
+      "hotel_name": "VONRESORT Golden Coast",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 25
+    },
+    "dobedanbeachresortcomfortside|antalya": {
+      "hotel_name": "Dobedan Beach Resort Comfort Side",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 4
+    },
+    "castivalhotel|antalya": {
+      "hotel_name": "Castival Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 15
+    },
+    "dobedanexclusivehotelbelek|antalya": {
+      "hotel_name": "Dobedan Exclusive Hotel Belek",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 49
+    },
+    "diamondexcellenceresortspa|antalya": {
+      "hotel_name": "Diamond Excellence Resort & Spa",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 179
+    },
+    "thesensedeluxehotel|antalya": {
+      "hotel_name": "The Sense De Luxe Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 363
+    },
+    "fameresidencelaraspa|antalya": {
+      "hotel_name": "Fame Residence Lara & SPA",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 21
+    },
+    "kamelyacollectionselinhotel|antalya": {
+      "hotel_name": "Kamelya Collection Selin Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil",
+        "aysegul"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 97
+    },
+    "ibisadana|adana": {
+      "hotel_name": "ibis Adana",
+      "city": "Adana",
+      "contributors": [
+        "adil"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 0
+    },
+    "thelandoflegendskingdomotel|antalya": {
+      "hotel_name": "The Land of Legends Kingdom Otel",
+      "city": "Antalya",
+      "contributors": [
+        "adil"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 0
+    },
+    "delphinimperialhotel|antalya": {
+      "hotel_name": "Delphin Imperial Hotel",
+      "city": "Antalya",
+      "contributors": [
+        "adil"
+      ],
+      "sources": [
+        "serper_google_maps"
+      ],
+      "reviews": 0
     }
   }
 }
