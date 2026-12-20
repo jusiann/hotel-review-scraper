@@ -9,8 +9,8 @@ Toplam 102 bölge sorgusu üç ekip üyesi arasında 34 / 34 / 34 olarak eşit d
 | Üye | Durum | Atanan Kapsam | Dokümantasyon |
 |---|---|---|---|
 | Adil | Tamamlandı (41.792 yorum) | Bursa, Sakarya, Afyonkarahisar, Yalova, Bolu (Serper + Playwright + HF) | [`adil-extracted-data/README.md`](adil-extracted-data/README.md) |
+| Ayşegül | Tamamlandı (29.709 yorum) | Mersin, Çanakkale, Adana, Antalya (105 otel, Serper) | [`aysegul-extracted-data/README.md`](aysegul-extracted-data/README.md) |
 | Metehan | Bekliyor | 34 bölge: Muğla, İzmir, Balıkesir, Aydın, Denizli, Kütahya | [`team_data/contributors/metehan/README.md`](team_data/contributors/metehan/README.md) |
-| Ayşegül | Bekliyor | 34 bölge: Antalya, Çanakkale, Mersin, Adana | [`team_data/contributors/aysegul/README.md`](team_data/contributors/aysegul/README.md) |
 | Umut | Bekliyor | 34 bölge: İstanbul, Nevşehir, Ankara, Trabzon, Kocaeli, Eskişehir, Konya, Kayseri, Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`team_data/contributors/umut/README.md`](team_data/contributors/umut/README.md) |
 
 ## Gereksinimler
@@ -85,18 +85,17 @@ python main.py team-merge
 - **Yorum tekilleştirme (`team_data/shared_registry/seen_hashes.txt`):** Normalize edilmiş otel adı ve yorum metninden üretilen SHA-256 hash değerleri ile çapraz kaynak tekrarları engellenir.
 - **İzole katkı klasörleri:** Her üye yalnızca kendi klasörüne yazdığı için Git birleştirme çakışması oluşmaz.
 
-## Mevcut Veri Özeti (`adil-extracted-data/`)
+## Mevcut Veri Özeti (Toplam: 71.501 Tekil Otel Yorumu)
 
-### Ana Otel Yorumları (`all_reviews_deduplicated.csv`)
+### Ekip Otel Yorumları (`YorumID,Yorum,Yorumtarihi,Rating`)
 
-Dosya: [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv) (41.792 tekil satır, 15.48 MB, UTF-8 `utf-8-sig`)
-
-| Kaynak | Yorum Sayısı | Asıl Platform | Kapsam |
+| Üye / Dosya | Tekil Yorum | Asıl Platform | Kapsam |
 |---|---:|---|---|
-| Serper.dev API | 31.569 | Google Maps Türkiye (2011–2026) | 5 il, 100 otel |
-| Playwright (Chromium) | 7.128 | Google Maps Türkiye (2012–2026) | 17 il, 1.440 otel |
-| Hugging Face (`opdullah/turkish-google-maps-reviews`) | 3.095 | Google Maps Türkiye (2017–2025) | Türkiye geneli otel kategorisi |
-| **Toplam (Tekil)** | **41.792** | **Google Maps Türkiye** | **1.547 tesis, 0 tekrar** |
+| Adil — [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv) | 41.792 | Google Maps Türkiye (2011–2026) | 1.547 tesis (Serper 31.569 + Playwright 7.128 + HF 3.095) |
+| Ayşegül — [`aysegul-extracted-data/all_reviews_deduplicated.csv`](aysegul-extracted-data/all_reviews_deduplicated.csv) | 29.709 | Google Maps Türkiye (2013–2026) | 105 tesis (Mersin 12.197, Çanakkale 8.019, Adana 7.276, Antalya 2.217) |
+| **Ekip Toplamı (Tekil)** | **71.501** | **Google Maps Türkiye** | **1.655 kayıtlı tesis, 0 çakışma** |
+
+Birleşik ekip puan dağılımı (1–5): `1★: 7.913` | `2★: 2.314` | `3★: 3.560` | `4★: 6.687` | `5★: 51.027`.
 
 ### Ek Akademik Veri Seti (`HUMIRSentimentDatasets.csv`)
 
