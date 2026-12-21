@@ -11,7 +11,7 @@ Toplam 102 bölge sorgusu üç ekip üyesi arasında 34 / 34 / 34 olarak eşit d
 | Adil | Tamamlandı (41.792 yorum) | Bursa, Sakarya, Afyonkarahisar, Yalova, Bolu (Serper + Playwright + HF) | [`adil-extracted-data/README.md`](adil-extracted-data/README.md) |
 | Ayşegül | Tamamlandı (29.709 yorum) | Mersin, Çanakkale, Adana, Antalya (105 otel, Serper) | [`aysegul-extracted-data/README.md`](aysegul-extracted-data/README.md) |
 | Metehan | Tamamlandı (29.732 yorum) | Muğla, Balıkesir, İzmir, Denizli, Aydın, Kütahya (125 otel, Serper) | [`metehan-extracted-data/README.md`](metehan-extracted-data/README.md) |
-| Umut | Bekliyor | 34 bölge: İstanbul, Nevşehir, Ankara, Trabzon, Kocaeli, Eskişehir, Konya, Kayseri, Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`team_data/contributors/umut/README.md`](team_data/contributors/umut/README.md) |
+| Umut | Bekliyor | 34 bölge: İstanbul, Nevşehir, Ankara, Trabzon, Kocaeli, Eskişehir, Konya, Kayseri,  Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`team_data/contributors/umut/README.md`](team_data/contributors/umut/README.md) |
 
 ## Gereksinimler
 
