@@ -11,7 +11,7 @@ Toplam 102 bölge sorgusu üç ekip üyesi arasında 34 / 34 / 34 olarak eşit d
 | Adil | Tamamlandı (41.792 yorum) | Bursa, Sakarya, Afyonkarahisar, Yalova, Bolu (Serper + Playwright + HF) | [`adil-extracted-data/README.md`](adil-extracted-data/README.md) |
 | Ayşegül | Tamamlandı (29.709 yorum) | Mersin, Çanakkale, Adana, Antalya (105 otel, Serper) | [`aysegul-extracted-data/README.md`](aysegul-extracted-data/README.md) |
 | Metehan | Tamamlandı (29.732 yorum) | Muğla, Balıkesir, İzmir, Denizli, Aydın, Kütahya (125 otel, Serper) | [`metehan-extracted-data/README.md`](metehan-extracted-data/README.md) |
-| Umut | Bekliyor | 34 bölge: İstanbul, Nevşehir, Ankara, Trabzon, Kocaeli, Eskişehir, Konya, Kayseri,  Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`team_data/contributors/umut/README.md`](team_data/contributors/umut/README.md) |
+| Umut | Kısmen tamamlandı (30.136 yorum) | Ankara, Eskişehir, Konya, Kocaeli (93 otel, Serper). Kalan: İstanbul, Nevşehir, Trabzon, Kayseri, Rize, Ordu, Samsun, Bartın, Erzurum, Kars, Gaziantep, Şanlıurfa, Mardin, Van | [`umut-extracted-data/README.md`](umut-extracted-data/README.md) · [`talimat`](team_data/contributors/umut/README.md) |
 
 ## Gereksinimler
 
@@ -85,7 +85,7 @@ python main.py team-merge
 - **Yorum tekilleştirme (`team_data/shared_registry/seen_hashes.txt`):** Normalize edilmiş otel adı ve yorum metninden üretilen SHA-256 hash değerleri ile çapraz kaynak tekrarları engellenir.
 - **İzole katkı klasörleri:** Her üye yalnızca kendi klasörüne yazdığı için Git birleştirme çakışması oluşmaz.
 
-## Mevcut Veri Özeti (Toplam: 101.233 Tekil Otel Yorumu)
+## Mevcut Veri Özeti (Toplam: 131.369 Tekil Otel Yorumu)
 
 ### Ekip Otel Yorumları (`YorumID,Yorum,Yorumtarihi,Rating`)
 
@@ -94,9 +94,10 @@ python main.py team-merge
 | Adil — [`adil-extracted-data/all_reviews_deduplicated.csv`](adil-extracted-data/all_reviews_deduplicated.csv) | 41.792 | Google Maps Türkiye (2011–2026) | 1.547 tesis (Serper 31.569 + Playwright 7.128 + HF 3.095) |
 | Metehan — [`metehan-extracted-data/all_reviews_deduplicated.csv`](metehan-extracted-data/all_reviews_deduplicated.csv) | 29.732 | Google Maps Türkiye (2013–2026) | 125 tesis (Muğla, Balıkesir, İzmir, Denizli, Aydın, Kütahya) |
 | Ayşegül — [`aysegul-extracted-data/all_reviews_deduplicated.csv`](aysegul-extracted-data/all_reviews_deduplicated.csv) | 29.709 | Google Maps Türkiye (2013–2026) | 105 tesis (Mersin, Çanakkale, Adana, Antalya) |
-| **Ekip Toplamı (Tekil)** | **101.233** | **Google Maps Türkiye** | **1.787 kayıtlı tesis, 0 çakışma** |
+| Umut — [`umut-extracted-data/all_reviews_deduplicated.csv`](umut-extracted-data/all_reviews_deduplicated.csv) | 30.136 | Google Maps Türkiye (2013–2026) | 93 tesis (Ankara, Eskişehir, Konya, Kocaeli; kısmi kapsam) |
+| **Ekip Toplamı (Tekil)** | **131.369** | **Google Maps Türkiye** | **1.880 kayıtlı tesis, 0 çakışma** |
 
-Birleşik ekip puan dağılımı (1–5): `1★: 10.841` | `2★: 3.142` | `3★: 4.938` | `4★: 9.189` | `5★: 73.123`.
+Birleşik ekip puan dağılımı (1–5): `1★: 14.083` | `2★: 4.076` | `3★: 6.343` | `4★: 11.984` | `5★: 94.883`.
 
 ### Ek Akademik Veri Seti (`HUMIRSentimentDatasets.csv`)
 
