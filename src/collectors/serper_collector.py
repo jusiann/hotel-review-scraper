@@ -25,6 +25,7 @@ from src.storage import (
     export_delivery_csv,
     merge_all_sources,
 )
+from src.team import CONTRIBUTORS_DIR, save_contributor_reviews
 
 logger = logging.getLogger(__name__)
 
@@ -335,6 +336,15 @@ class SerperCollector(BaseCollector):
                         encoding=self.settings.csv_encoding,
                     )
                     collected.extend(hotel_batch)
+                    if self.contributor and self.contributor != "anonymous":
+                        save_contributor_reviews(
+                            self.contributor,
+                            self.name,
+                            hotel_batch,
+                            registry=self.team_registry,
+                            contributors_dir=CONTRIBUTORS_DIR,
+                            encoding=self.settings.csv_encoding,
+                        )
                     if self.team_registry is not None:
                         self.team_registry.register_hotel(
                             contributor=self.contributor,
@@ -347,7 +357,8 @@ class SerperCollector(BaseCollector):
                             url=str(hotel.get("url") or ""),
                             review_count=len(hotel_batch),
                         )
-                        self.team_registry.register_reviews(hotel_batch, contributor=self.contributor)
+                        if not self.contributor or self.contributor == "anonymous":
+                            self.team_registry.register_reviews(hotel_batch, contributor=self.contributor)
                         self.team_registry.save()
 
                 done_hotels.add(hotel_id)
